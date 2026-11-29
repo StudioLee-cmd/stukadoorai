@@ -2,6 +2,7 @@
 title: "Offerte-afspraken stukadoor: zo rijd je niet meer voor niets"
 excerpt: "Een offertegesprek waar de klant niet thuis is kost je een uur, brandstof en omzet. Met deze herinnerings-aanpak gebeurt dat bijna nooit meer."
 date: "2026-04-23"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/offerte-afspraak-stukadoor-herinneringen.jpg"
 tags: ["Herinneringen", "Offertes", "Stukadoor"]
@@ -83,7 +84,7 @@ Je kunt dit handmatig doen, maar dat houd je niet vol. De meeste stukadoors auto
 - **Boekingstool met ingebouwde herinneringen** (zoals Calendly Pro of een eigen agenda-tool die op WhatsApp koppelt). Werkt automatisch zodra een afspraak is ingepland.
 - **CRM met herinneringen-workflow** (zoals HighLevel of een aangepast n8n-systeem). Volautomatisch, koppelt aan WhatsApp + e-mail.
 
-Wil je dit zonder zelf in te richten? Onze [chatbot vangt de aanvragen 24/7 op](/chatbot) en koppelt direct door naar je agenda. Een [AI telefonist](/voice-ai) plant ook telefonisch ingelopen aanvragen netjes in en regelt de eerste bevestiging in dezelfde flow.
+Een chatbot kan aanvragen ook buiten werktijd opvangen en koppelen aan je agenda. Een AI-telefonist kan afspraken vanuit telefoontjes inplannen en de eerste bevestiging versturen.
 
 ## Wat te doen als de klant tóch niet thuis is
 
@@ -108,5 +109,3 @@ Praktisch stappenplan voor een gemiddelde stukadoor:
 2. **Deze week**: zet een terugkerende reminder in je agenda om de WhatsApp-berichten elke ochtend handmatig te sturen voor afspraken van de volgende dag.
 3. **Volgende week**: koppel je agenda aan een tool die dit automatiseert (zelfs een gratis Calendly-account werkt al).
 4. **Deze maand**: meet je no-show-percentage 4 weken voor en 4 weken na invoering. Resultaten stomen je omhoog.
-
-Wil je weten of dit voor jouw bedrijf de moeite waard is? [Vraag een gratis AI-scan aan](/gratis-scan), we kijken naar je huidige offerte-conversie en bouwen het herinnerings-systeem voor je in.

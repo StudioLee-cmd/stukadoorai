@@ -2,6 +2,7 @@
 title: "Vindbaarheid als stukadoor: zo word je gevonden op Google"
 excerpt: "Ontdek hoe je als stukadoor beter gevonden wordt op Google met lokale SEO, een sterk Google Bedrijfsprofiel, reviews en slimme content."
 date: "2026-03-30"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/vindbaarheid-stukadoor-google-gevonden-worden.jpg"
 tags: ["Vindbaarheid", "SEO", "Groei"]
@@ -86,5 +87,3 @@ Zorg dat je bedrijfsnaam, adres en telefoonnummer overal hetzelfde zijn: website
 Check alle platforms waar je vermeld staat en corrigeer afwijkingen. Zelfs kleine verschillen ("straat" vs "str.", een oud telefoonnummer, een vorig adres) verwarren Google en verlagen je positie in de zoekresultaten.
 
 Meld je aan bij relevante bedrijvengidsen en platforms: Werkspot, Klusio, Bouwinfo en lokale bedrijvengidsen. Elk kwalitatief vermeldingspunt versterkt je online autoriteit en helpt je ranking.
-
-Wil je weten hoe vindbaar jij bent op Google? Vraag een [gratis AI-scan](/gratis-scan) aan.

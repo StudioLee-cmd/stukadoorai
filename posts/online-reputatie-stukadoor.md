@@ -2,6 +2,7 @@
 title: "Online reputatie als stukadoor: reviews die vertrouwen opbouwen"
 excerpt: "Je online reputatie bepaalt of klanten jou kiezen voor hun project. Leer hoe je als stukadoor reviews verzamelt en je imago beschermt."
 date: "2026-03-28"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/online-reputatie-stukadoor.png"
 tags: ["online reputatie", "stukadoor", "reviews"]
@@ -59,11 +60,3 @@ De combinatie van sterke reviews, professionele foto's en een compleet Google Be
 ## Investeren in reputatie loont
 
 Stukadoors die structureel aan hun online reputatie werken, merken het verschil binnen maanden. Meer aanvragen, minder prijsonderhandeling, en meer doorverwijzingen van tevreden klanten. Combineer dit met een sterk [merk](/blog/branding-stukadoor) voor maximaal effect. De investering is minimaal — het rendement is blijvend.
-
-## Hulp nodig?
-
-Bij StukadoorAI helpen we stukadoors met het opbouwen van een sterke online reputatie. Alles voor slechts 15 minuten per maand van jouw tijd.
-
-Geen groei?
-
-Vraag een [gratis AI-scan](/gratis-scan) aan.

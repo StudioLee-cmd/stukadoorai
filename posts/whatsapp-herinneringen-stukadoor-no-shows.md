@@ -2,6 +2,7 @@
 title: "WhatsApp herinneringen voor stukadoors: minder no-shows"
 excerpt: "Ontdek hoe WhatsApp-herinneringen je stukadoorsagenda vullen, no-shows halveren en materiaalverspilling voorkomen. Praktische voorbeelden en timing."
 date: "2026-04-16"
+updated: "2026-11-29"
 cluster: "no-shows"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/whatsapp-herinneringen-stukadoor-no-shows.jpg"
@@ -34,7 +35,7 @@ Een goede WhatsApp-herinnering doet drie dingen tegelijk: hij bevestigt de afspr
 
 Technisch is het simpel: een agenda (bijvoorbeeld Google Calendar of een booking-app) is gekoppeld aan WhatsApp Business of de WhatsApp Business API. Op vooraf ingestelde momenten triggert de planner een sjabloon, gepersonaliseerd met naam, datum, tijd en adres. De klant antwoordt of klikt, en die status komt terug in jouw inbox of agenda.
 
-Een [AI-telefonist die gemiste oproepen opvangt](/voice-ai) vult dit perfect aan: als de klant terugbelt om iets te vragen of te verzetten en jij staat met een troffel in je hand, vangt de AI op en stuurt direct een sms of WhatsApp met de samenvatting. Geen leads of afspraken gemist, ook als je niet bij de telefoon kunt.
+Een AI-telefonist die gemiste oproepen opvangt vult dit perfect aan: als de klant terugbelt om iets te vragen of te verzetten en jij staat met een troffel in je hand, vangt de AI op en stuurt direct een sms of WhatsApp met de samenvatting. Geen leads of afspraken gemist, ook als je niet bij de telefoon kunt.
 
 ## De beste timing: 48 uur, 24 uur en 2 uur vooraf
 
@@ -95,6 +96,6 @@ Drie startpaden, afhankelijk van je situatie:
 
 - **Solo stukadoor zonder team:** WhatsApp Business app installeren, snelle antwoorden instellen, en handmatig herinneringen versturen 's avonds (15 minuten per week voor 20 afspraken). Goedkoop maar arbeidsintensief.
 - **Team van 2-4 met eigen planner:** WhatsApp Business API + planner-tool die met je agenda koppelt. Berichten gaan automatisch, de planner reageert op antwoorden. Investering 50 tot 100 euro per maand.
-- **Bedrijf met meerdere ploegen:** managed service waarbij wij de complete bereikbaarheid (WhatsApp + Voice AI + chatbot + agenda + facturatie) voor je opzetten en draaiend houden. Vast bedrag per maand, alles klaar zonder dat jij zelf hoeft te bouwen.
+- **Bedrijf met meerdere ploegen:** koppel WhatsApp, telefonie en de chatbot aan je agenda, zodat wijzigingen bij de juiste ploeg terechtkomen.
 
-Voor de meeste stukadoors is optie 2 of 3 binnen één maand terugverdiend op alleen al de verminderde no-shows. Plan een [gratis scan van je agenda en bereikbaarheid](/gratis-scan) en we tonen exact wat jij verliest en wat een setup je oplevert.
+Voor de meeste stukadoors is optie 2 of 3 binnen één maand terugverdiend op alleen al de verminderde no-shows.

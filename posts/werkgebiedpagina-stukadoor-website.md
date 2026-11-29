@@ -2,6 +2,7 @@
 title: "Werkgebiedpagina's voor stukadoors: gevonden in elke plaats"
 slug: werkgebiedpagina-stukadoor-website
 date: "2026-11-29"
+updated: "2026-11-29"
 excerpt: "Een werkgebied pagina op je stukadoor website per plaats waar je echt werkt: wat erop staat, wat Google afstraft en met welke plaatsen je begint."
 image: "/images/blog/werkgebiedpagina-stukadoor-website.jpg"
 authorSlug: "tim-van-der-lee"
@@ -21,7 +22,7 @@ Drie oorzaken die je bij je eigen site kunt nagaan:
 2. **Je projecten hebben geen plaats.** Je portfolio laat mooie plafonds zien, maar niet waar ze zitten.
 3. **Er is geen pagina om naartoe te linken.** Zelfs als iemand je in Baarn aanbeveelt, landt hij op je homepage.
 
-Werkgebiedpagina's zijn één onderdeel van je lokale vindbaarheid. Je Google Bedrijfsprofiel en de rest van je lokale aanpak lees je in [lokale SEO voor stukadoors](/blog/lokale-seo-stukadoor-meer-opdrachten). Wat je op je site verder kunt doen, staat op de pagina over [SEO voor stukadoors](/seo). Een plek bovenaan beloven kan niemand; een goede pagina per plaats geeft Google wel een reden om je daar te laten zien.
+Werkgebiedpagina's zijn één onderdeel van je lokale vindbaarheid. Je Google Bedrijfsprofiel en de rest van je lokale aanpak lees je in [lokale SEO voor stukadoors](/blog/lokale-seo-stukadoor-meer-opdrachten). Een plek bovenaan beloven kan niemand; een goede pagina per plaats geeft Google wel een reden om je daar te laten zien.
 
 ## Wat Google afstraft: pagina's die alleen de plaatsnaam wisselen
 
@@ -93,7 +94,7 @@ Ook met goede bedoelingen gaat het vaak op dezelfde punten mis. Let op deze vijf
 - **Plaatsen waar je nooit werkt.** Een pagina voor een stad op een uur rijden, alleen omdat daar veel gezocht wordt.
 - **Een lange lijst plaatsnamen onderaan elke pagina.** Dat helpt niemand en ziet er rommelig uit.
 - **Stockfoto's in plaats van eigen werk.** Bezoekers zien het verschil.
-- **Geen manier om contact op te nemen.** Een bezoeker die overtuigd is, moet meteen een vraag kunnen stellen. Een [chatbot op je website](/chatbot) beantwoordt die vraag ook 's avonds.
+- **Geen manier om contact op te nemen.** Een bezoeker die overtuigd is, moet meteen een vraag kunnen stellen. Een chatbot op je website beantwoordt die vraag ook 's avonds.
 - **Pagina's die nooit worden bijgewerkt.** Voeg nieuwe projecten toe en haal plaatsen weg waar je niet meer komt.
 
 ## Aan de slag: je eerste drie plaatspagina's deze maand

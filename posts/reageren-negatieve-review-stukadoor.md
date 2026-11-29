@@ -2,6 +2,7 @@
 title: "Negatieve review als stukadoor: zo reageer je zonder schade"
 slug: reageren-negatieve-review-stukadoor
 date: "2026-11-29"
+updated: "2026-11-29"
 excerpt: "Reageren op een negatieve review als stukadoor: wat je in het eerste uur doet, een antwoord van vier zinnen en wanneer Google een review verwijdert."
 image: "/images/blog/reageren-negatieve-review-stukadoor.jpg"
 authorSlug: "tim-van-der-lee"
@@ -21,7 +22,7 @@ Een reactie die je in je boosheid schrijft, blijft online staan. Daarom gebruik 
 4. **Bepaal of de klacht terecht, half terecht of onterecht is.** Dat bepaalt de toon van je antwoord.
 5. **Laat het een nacht liggen als je nog boos bent.** Een antwoord binnen een dag is snel genoeg.
 
-Een negatieve review is vervelend, maar zelden het einde van je reputatie. Hoe je die reputatie in het algemeen opbouwt, lees je in [online reputatie voor stukadoors](/blog/online-reputatie-stukadoor). Alles over het verzamelen en beheren van [Google reviews voor stukadoors](/reviews) staat op de reviewpagina.
+Een negatieve review is vervelend, maar zelden het einde van je reputatie. Hoe je die reputatie in het algemeen opbouwt, lees je in [online reputatie voor stukadoors](/blog/online-reputatie-stukadoor). Voor het verzamelen en beheren van reviews vind je meer uitleg in de gids over [reviews automatisch verzamelen](/blog/reviews-automatisch-verzamelen-stukadoor).
 
 ## Lees de review als een toekomstige klant
 
@@ -91,7 +92,7 @@ Een paar reacties maken het altijd erger. Sla ze over:
 
 Eén review van één ster valt minder op als er tientallen goede omheen staan. Google schrijft ook dat de klant een melding krijgt als je reageert en zijn review daarna nog kan aanpassen. Een klant die zich gehoord voelt, doet dat soms ook.
 
-Daarnaast helpt het om tevreden klanten na elke klus om een review te vragen. Hoe je daar een vaste gewoonte van maakt, lees je in [meer Google reviews als stukadoor](/blog/meer-google-reviews-als-stukadoor). Hoe meer recente, eerlijke reviews je hebt, hoe minder die ene uitschieter zegt. Google noemt het reageren op reviews bovendien als een van de tips om je positie in lokale zoekresultaten te verbeteren. Hoe dat samenhangt met je vindbaarheid, lees je bij [SEO voor stukadoors](/seo).
+Daarnaast helpt het om tevreden klanten na elke klus om een review te vragen. Hoe je daar een vaste gewoonte van maakt, lees je in [meer Google reviews als stukadoor](/blog/meer-google-reviews-als-stukadoor). Hoe meer recente, eerlijke reviews je hebt, hoe minder die ene uitschieter zegt. Google noemt het reageren op reviews bovendien als een van de tips om je positie in lokale zoekresultaten te verbeteren. Hoe dat samenhangt met je vindbaarheid, lees je bij [lokale SEO voor stukadoors](/blog/lokale-seo-stukadoor-meer-opdrachten).
 
 ## Aan de slag: je reactieplan deze week klaarzetten
 

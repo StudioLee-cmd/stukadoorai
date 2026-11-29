@@ -2,6 +2,7 @@
 title: "Offertes sneller versturen als stukadoor: zo win je meer klussen"
 excerpt: "Offerteverzoeken laten liggen kost je klussen. Ontdek hoe stukadoors sneller offreren en meer opdrachten binnenhalen."
 date: "2026-03-10"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/offertes-sneller-versturen-stukadoor.png"
 tags: ["Stukadoor", "Offertes", "Bedrijfsvoering"]
@@ -87,9 +88,5 @@ Bij een gemiddelde kluswaarde van €2.500 en 4 offerteverzoeken per week is het
 ## Conclusie
 
 Stucwerk is vakmanschap — maar klussen winnen draait om snelheid en communicatie. De stukadoor die als eerste reageert met een professionele offerte, wint de klus. Elke keer weer.
-
-Met [StukadoorAI](/) automatiseer je je offerteproces van aanvraag tot opvolging. Onze managed service kost slechts 15 minuten van je tijd per maand.
-
-Vraag een [gratis scan](/gratis-scan) aan en ontdek hoeveel klussen je laat liggen.
 
 Lees ook onze andere artikelen over [online groei voor stukadoors](/blog).

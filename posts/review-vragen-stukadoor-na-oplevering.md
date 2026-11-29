@@ -2,6 +2,7 @@
 title: "Review vragen als stukadoor: het moment na de oplevering"
 excerpt: "Het stucwerk is klaar, de klant is blij. Dat is het moment voor een review. Zo vraag je het als stukadoor."
 date: "2026-04-12"
+updated: "2026-11-29"
 cluster: "review-automatisering"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/review-vragen-stukadoor-na-oplevering.jpg"
@@ -29,7 +30,7 @@ Na 3 dagen geen reactie: één herinnering. Daarna stop je.
 
 ## Automatiseer het verzoek
 
-Met een [automatisch review-systeem](/reviews) gaat het bericht vanzelf uit na elke oplevering. Je hoeft er niet aan te denken, en toch groeit je reviewaantal gestaag.
+Met een automatisch review-systeem gaat het bericht vanzelf uit na elke oplevering. Je hoeft er niet aan te denken, en toch groeit je reviewaantal gestaag.
 
 ## Foto's versterken de review
 
@@ -38,5 +39,3 @@ Vraag de klant of je een foto van het eindresultaat mag maken. Een review met ee
 ## Meer reviews, meer opdrachten
 
 Elke review is een verkoopargument dat 24/7 voor je werkt. Een stukadoor met 30 reviews wint het van een concurrent met 5. Begin bij je eerstvolgende oplevering.
-
-Wil je weten hoe je online reputatie er nu voor staat? Vraag een [gratis scan](/gratis-scan) aan.

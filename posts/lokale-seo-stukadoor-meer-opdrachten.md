@@ -2,6 +2,7 @@
 title: "Lokale SEO als stukadoor: meer opdrachten via Google"
 excerpt: "Meer stukadoorwerk via Google? Ontdek hoe lokale SEO je helpt om gevonden te worden door klanten die nu een stukadoor zoeken."
 date: "2026-04-04"
+updated: "2026-11-29"
 cluster: "vindbaarheid"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/lokale-seo-stukadoor-meer-opdrachten.jpg"
@@ -59,11 +60,9 @@ Net als andere bouwvakkers gebruiken veel stukadoors Werkspot. De commissiekoste
 
 SEO bouwt een eigen klantenstroom op naast Werkspot. Na zes maanden consistent werken komen de eerste directe opdrachten via Google binnen — zonder dat je voor elke lead betaalt.
 
-## Managed SEO: focus op stukken, niet op marketing
+## Lokale SEO bijhouden
 
-Lokale SEO vereist consistentie: regelmatig content publiceren, je Google profiel bijhouden, reviews monitoren en reageren, [social media](/social-media) onderhouden. Met een managed service als [StudioLee](/tarieven) wordt dit allemaal voor je geregeld.
-
-Je investeert maar [15 minuten per maand](/gratis-scan) voor een update call.
+Publiceer regelmatig content, houd je Google Bedrijfsprofiel actueel, lees en beantwoord reviews en houd je sociale kanalen bij.
 
 ## Veelgestelde vragen
 
@@ -82,5 +81,3 @@ Hoe meer concurrentie, hoe belangrijker SEO wordt. In concurrerende regio's win 
 ## Conclusie
 
 Als stukadoor is lokale SEO de efficiëntste manier om meer opdrachten binnen te halen zonder afhankelijk te zijn van platforms. Een sterk Google profiel, relevante content en structurele reviews maken je de zichtbaarste stukadoor in je regio.
-
-Wil je weten hoe je er nu voorstaat? Start een [gratis scan](/gratis-scan) en ontvang binnen 24 uur een persoonlijk actieplan.

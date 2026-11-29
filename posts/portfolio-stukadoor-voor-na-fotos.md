@@ -2,6 +2,7 @@
 title: "Een portfolio als stukadoor: hoe voor-en-na foto's meer klussen opleveren"
 excerpt: "Leer hoe je als stukadoor een portfolio opbouwt dat potentiele klanten overtuigt."
 date: "2026-03-14"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/portfolio-stukadoor-voor-na-fotos.png"
 tags: ["Portfolio", "Marketing", "Groei"]
@@ -49,5 +50,3 @@ Vraag klanten of je foto's van hun project mag gebruiken. De meeste klanten vind
 ## Conclusie
 
 Een sterk portfolio is de brug tussen je vakmanschap en nieuwe klanten. Het kost je vijf minuten per project om goede foto's te maken, maar het levert je opdrachten op die je anders misloopt. Begin vandaag: maak bij je volgende klus bewust voor-en-na foto's en plaats ze online.
-
-Wil je weten hoe je jouw online zichtbaarheid als stukadoor kunt verbeteren? Vraag een [gratis scan aan](/gratis-scan) en krijg direct inzicht.

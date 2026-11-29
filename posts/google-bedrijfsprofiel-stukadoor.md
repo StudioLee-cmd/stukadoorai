@@ -2,6 +2,7 @@
 title: "Google Bedrijfsprofiel als stukadoor: meer klussen uit je buurt"
 excerpt: "Leer hoe je als stukadoor je Google Bedrijfsprofiel optimaliseert voor meer lokale opdrachten en beter gevonden worden."
 date: "2026-03-20"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/google-bedrijfsprofiel-stukadoor.png"
 tags: ["Google", "Lokaal", "Vindbaarheid"]
@@ -59,4 +60,4 @@ Versterk je online aanwezigheid verder met [social media](/blog/social-media-stu
 
 ## Conclusie
 
-Je Google Bedrijfsprofiel is je digitale etalage als stukadoor. Met een compleet profiel, actieve reviews en regelmatige foto-updates verschijn je bovenaan in lokale zoekresultaten. Begin vandaag: claim je profiel op business.google.com en vul alle velden in. Wil je weten hoe je stukadoorsbedrijf er online voor staat? Vraag een [gratis scan](/gratis-scan) aan.
+Je Google Bedrijfsprofiel is je digitale etalage als stukadoor. Met een compleet profiel, actieve reviews en regelmatige foto-updates verschijn je bovenaan in lokale zoekresultaten. Begin vandaag: claim je profiel op business.google.com en vul alle velden in.

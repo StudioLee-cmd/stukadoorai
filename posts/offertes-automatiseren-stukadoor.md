@@ -2,6 +2,7 @@
 title: "Offertes automatiseren als stukadoor: sneller reageren, meer opdrachten"
 excerpt: "Elke uur dat je wacht met reageren op een offerteaanvraag, daalt de kans op de opdracht met 10%. Leer hoe je sneller offertes uitbrengt zonder meer tijd kwijt te zijn."
 date: "2026-04-02"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/offertes-automatiseren-stukadoor.jpg"
 tags: ["Offertes", "Automatisering"]
@@ -91,5 +92,3 @@ Selectief. Reageer alleen op leads die bij je passen (regio, type werk, budget).
 ## Conclusie
 
 Sneller reageren op offerteaanvragen is de meest impactvolle verandering die je als stukadoor kunt maken. Een automatische ontvangstbevestiging, standaard templates en een prijscalculator op je website kosten weinig en leveren direct meer opdrachten op.
-
-Wil je weten hoe je jouw offerteproces kunt verbeteren? [Vraag een gratis scan aan](/gratis-scan) en krijg direct inzicht in de mogelijkheden.

@@ -2,6 +2,7 @@
 title: "Offertes als stukadoor: sneller reageren en meer klussen winnen"
 excerpt: "De snelste offerte wint vaak de klus. Ontdek hoe je als stukadoor je offerteproces versnelt en meer opdrachten binnenhaalt."
 date: "2026-03-24"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/offertes-stukadoor-meer-klussen.png"
 tags: ["Offerte", "Klussen", "Groei"]
@@ -79,14 +80,6 @@ De snelste offerte wint, maar alleen als je de aanvraag ook binnenkrijgt. Zorg d
 - **Reageer snel op online aanvragen** — binnen een uur bellen maakt meer indruk dan een e-mail de volgende dag
 
 Lees ook hoe je je [stukadoorwebsite als aanvraagmachine](/blog/stukadoor-website-aanvraagmachine) inricht.
-
-## Geen tijd voor marketing? Laat het over aan een specialist
-
-Als stukadoor is je tijd het meest waard op de bouwplaats, niet achter een laptop. Met een managed service besteed je slechts **15 minuten per maand** aan een kort gesprek. De rest — online vindbaarheid, reviews, social media — wordt voor je opgepakt.
-
-Het risico ligt 100% bij ons.
-
-[Vraag een gratis scan aan](/gratis-scan) en ontdek hoe je meer offerte-aanvragen kunt binnenhalen.
 
 ## Conclusie
 

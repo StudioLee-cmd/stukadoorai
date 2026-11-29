@@ -2,6 +2,7 @@
 title: "Leads opvolgen als stukadoor: geen offerte missen"
 excerpt: "Offertes die onbeantwoord blijven kosten je als stukadoor klussen en omzet. Leer hoe je met slimme opvolging meer offertes omzet in opdrachten."
 date: "2026-04-03"
+updated: "2026-11-29"
 cluster: "lead-opvolging"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/leads-opvolgen-stukadoor-offerte.jpg"
@@ -23,7 +24,7 @@ Na het versturen van je offerte:
 
 **Stap 3 (dag 10):** Laatste bericht: "Heeft u al een keuze gemaakt? Ik hoor het graag zodat ik mijn planning kan bijwerken." Dit laat zien dat je professioneel en druk bent — wat de urgentie verhoogt.
 
-Na drie contactmomenten zonder reactie: parkeer de lead. Met een [geautomatiseerd systeem](/chatbot) vergeet je nooit een follow-up. Meer is teveel. Systemen zoals die van [StukadoorAI](/) automatiseren deze flow.
+Na drie contactmomenten zonder reactie parkeer je de aanvraag. Zet de drie momenten in een vast opvolgschema, zodat je er geen vergeet.
 
 ![Professioneel stukadoorsgereedschap op schone werkplek](/images/blog/leads-opvolgen-stukadoor-offerte-2.jpg)
 
@@ -57,5 +58,3 @@ Ja. Een kleine klus van €400 leidt vaak tot een grote opdracht van €4.000. D
 ## Conclusie
 
 Leads opvolgen is geen opdringerig verkopen — het is professionaliteit. Drie contactmomenten in twee weken, een heldere offerte en een kwartaalcheck op verloren leads. Dat is het verschil.
-
-Benieuwd hoe StukadoorAI je lead opvolging automatiseert? Vraag een [gratis scan](/gratis-scan) aan. StudioLee regelt het — jij levert stucwerk.

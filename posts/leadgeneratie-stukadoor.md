@@ -2,6 +2,7 @@
 title: "Leadgeneratie als stukadoor: meer klussen buiten Google om"
 excerpt: "Google is niet het enige kanaal voor nieuwe klussen. Ontdek 5 leadbronnen die de meeste stukadoors over het hoofd zien."
 date: "2026-03-24"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/leadgeneratie-stukadoor.png"
 tags: ["leadgeneratie", "stukadoor", "klanten werven"]
@@ -70,12 +71,6 @@ De sterkste leadstrategie combineert beide werelden:
 | Website met portfolio | Relaties met aannemers |
 | [Email heractivering](/blog/email-marketing-stukadoor-herhaalopdrachten) | Lokale evenementen |
 | Social media projecten | Mond-tot-mondreclame |
-
-## Geen tijd voor leadgeneratie?
-
-Bij StudioLee nemen we de complete online leadgeneratie over. Van [Google optimalisatie](/blog/hoe-stukadoors-meer-klanten-vinden-via-google) tot content marketing — alles draait terwijl jij stuct. Met slechts **15 minuten per maand** aan jouw kant.
-
-[Vraag een gratis scan aan](/gratis-scan) en ontdek welke leadkanalen voor jou het best werken.
 
 ## Conclusie
 

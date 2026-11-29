@@ -2,6 +2,7 @@
 title: "Meerwerk vastleggen als stukadoor: zwart op wit zonder gedoe"
 slug: meerwerk-vastleggen-stukadoor
 date: "2026-11-28"
+updated: "2026-11-29"
 excerpt: "Meerwerk vastleggen als stukadoor met een foto, twee zinnen en een akkoord via WhatsApp. Wat in je offerte hoort en hoe het op de factuur komt."
 image: "/images/blog/meerwerk-vastleggen-stukadoor.jpg"
 authorSlug: "tim-van-der-lee"
@@ -20,7 +21,7 @@ Meerwerk bij stucwerk komt bijna altijd uit een van deze vier hoeken:
 3. **Wensen van de klant.** "Kun je de gang ook doen?" of "Wordt het plafond nog gladder?" Een andere afwerking of een extra ruimte is meerwerk.
 4. **Omstandigheden op de klus.** Een ruimte die niet leeg is, een vloer die niet afgedekt kan worden, een wand die nog niet droog is.
 
-Bij de eerste twee kon je het vaak niet zien bij de kijkafspraak. Bij de laatste twee kiest de klant zelf. In alle vier gevallen geldt: hoe eerder je het benoemt, hoe kleiner de kans op gedoe. Duidelijke afspraken zijn ook de basis van goede [Google reviews voor stukadoors](/reviews), want een klant die niet verrast wordt door de factuur, schrijft eerder iets positiefs.
+Bij de eerste twee kon je het vaak niet zien bij de kijkafspraak. Bij de laatste twee kiest de klant zelf. In alle vier gevallen geldt: hoe eerder je het benoemt, hoe kleiner de kans op gedoe. Duidelijke afspraken zijn ook de basis van goede Google reviews voor stukadoors, want een klant die niet verrast wordt door de factuur, schrijft eerder iets positiefs.
 
 ## Wat de wet zegt over meerwerk en waarschuwen
 
@@ -79,7 +80,7 @@ Een klant schrikt niet van meerwerk dat hij zelf heeft goedgekeurd. Hij schrikt 
 - **Verwijs naar de datum van het akkoord.** Bijvoorbeeld: "Meerwerk scheurherstel woonkamer, akkoord via WhatsApp op dinsdag."
 - **Noem het meerwerk bij de oplevering.** Loop het samen met de klant langs voordat de factuur komt. Dan is er geen verrassing meer.
 
-Komen er tijdens de klus veel vragen over voortgang of planning, dan helpt het als die vragen ergens anders terechtkomen dan op je telefoon terwijl je stuct. Een [chatbot op je website](/chatbot) beantwoordt de standaardvragen, zodat jij alleen het meerwerk zelf hoeft te bespreken. Meer over vaste afspraken met klanten lees je in [klantcommunicatie voor stukadoors](/blog/klantcommunicatie-stukadoor).
+Komen er tijdens de klus veel vragen over voortgang of planning, dan helpt het als die vragen ergens anders terechtkomen dan op je telefoon terwijl je stuct. Een chatbot op je website beantwoordt de standaardvragen, zodat jij alleen het meerwerk zelf hoeft te bespreken. Meer over vaste afspraken met klanten lees je in [klantcommunicatie voor stukadoors](/blog/klantcommunicatie-stukadoor).
 
 ## Hoe duidelijke afspraken eindigen in een goede review
 

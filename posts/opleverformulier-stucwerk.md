@@ -2,6 +2,7 @@
 title: "Opleverformulier stucwerk: een klus afsluiten zonder discussie"
 slug: opleverformulier-stucwerk
 date: "2026-11-28"
+updated: "2026-11-29"
 excerpt: "Een opleverformulier voor stucwerk legt vast wat er is gedaan, hoe het eruitzag en wat nog openstaat. Wat erop hoort, met een ingevuld voorbeeld."
 image: "/images/blog/opleverformulier-stucwerk.jpg"
 authorSlug: "tim-van-der-lee"
@@ -19,7 +20,7 @@ Een mondelinge oplevering voelt prettig: een handdruk, een compliment, klaar. Ma
 2. **Het maakt restpunten concreet.** Niet "nog wat kleine dingetjes", maar een lijst met wat, waar en wanneer.
 3. **Het sluit de klus af.** Na de handtekening kan de factuur de deur uit, en weet de klant dat het werk klaar is.
 
-Daarnaast is een nette oplevering het moment waarop een klant het meest tevreden is. Dat is precies het moment waarop een eerlijke [Google review voor je stukadoorsbedrijf](/reviews) het makkelijkst komt, maar daarover verderop meer.
+Daarnaast is een nette oplevering het moment waarop een klant het meest tevreden is. Dat is precies het moment waarop een eerlijke Google review voor je stukadoorsbedrijf het makkelijkst komt, maar daarover verderop meer.
 
 ## Wat de wet zegt over oplevering
 
@@ -85,7 +86,7 @@ Een oplevering hoeft geen uur te duren. Met deze 6 stappen ben je in een kwartie
 5. **Vul het formulier ter plekke in.** Niet 's avonds uit je hoofd, maar samen met de klant.
 6. **Laat de klant tekenen en stuur meteen een kopie.** Per mail of WhatsApp, met de foto's erbij.
 
-De foto's van de oplevering zijn ook bruikbaar voor je portfolio. Hoe je daar mooie voor-en-na-beelden van maakt, lees je in [voor-en-na-foto's voor je stukadoorsportfolio](/blog/portfolio-stukadoor-voor-na-fotos). Wil je ze daarna inzetten op Instagram of Facebook, kijk dan bij [social media voor stukadoors](/social-media).
+De foto's van de oplevering zijn ook bruikbaar voor je portfolio. Hoe je daar mooie voor-en-na-beelden van maakt, lees je in [voor-en-na-foto's voor je stukadoorsportfolio](/blog/portfolio-stukadoor-voor-na-fotos). Wil je ze daarna inzetten op Instagram of Facebook, kijk dan bij [social media voor stukadoors](/blog/social-media-stukadoors-zichtbaar).
 
 ## Restpunten afspreken zonder dat de klus blijft hangen
 

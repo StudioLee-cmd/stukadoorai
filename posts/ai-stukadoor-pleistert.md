@@ -2,6 +2,7 @@
 title: "AI-Stukadoor Pleistert Sneller dan Elke Vakman"
 excerpt: "Een AI-stukadoor die sneller pleistert? 1 april! Maar reviews automatiseren kan wél — ontdek hoe je meer Google Reviews verzamelt."
 date: "2026-04-01"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/ai-stukadoor-pleistert.jpg"
 tags: ["1 April", "Reviews", "Automatisering"]
@@ -63,5 +64,3 @@ Google beloont actieve profielen. Regelmatig reageren op reviews verbetert je po
 Reviews verzamelen hoeft geen tijd te kosten. Met automatische berichten na elke klus, de juiste timing en actief reageren bouw je een sterk online profiel dat klanten overtuigt en Google beloont.
 
 Geen AI-stukadoor nodig — gewoon een slim systeem dat reviews voor je verzamelt terwijl jij doet wat je het beste kunt: strakke muren afleveren.
-
-Wil je weten hoe automatische review-verzameling werkt voor jouw stukadoorsbedrijf? Vraag een [gratis AI-scan](/gratis-scan) aan en ontdek de mogelijkheden.

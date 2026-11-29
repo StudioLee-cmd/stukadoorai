@@ -2,6 +2,7 @@
 title: "Klant annuleert stucwerk: zo beperk je de schade"
 excerpt: "Last-minute annuleringen kosten stukadoors honderden euro's per keer. Leer hoe je annuleringen voorkomt en de financiële schade beperkt met duidelijke afspraken."
 date: "2026-04-11"
+updated: "2026-11-29"
 cluster: "no-shows"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/annulering-stucwerk-schade-beperken.jpg"
@@ -51,7 +52,7 @@ Stuur tussendoor een kort bericht:
 - **1 week voor de klus:** "Volgende week starten we. Graag even checken of de ruimte vrij is en meubels zijn afgedekt"
 - **1 dag van tevoren:** "Morgen zijn we er om [tijd]. Tot dan!"
 
-Dit zijn geen verkoopberichten. Het is gewoon goede communicatie die de klant betrokken houdt en de kans op last-minute verrassingen verkleint. Met een [automatisch berichtensysteem](/voice-ai) gaan deze berichten vanzelf uit.
+Dit zijn geen verkoopberichten. Het is gewoon goede communicatie die de klant betrokken houdt en de kans op last-minute verrassingen verkleint. Met een automatisch berichtensysteem gaan deze berichten vanzelf uit.
 
 ![Stucwerk gereedschap op een schone werkplek met emmers en spanen](/images/blog/annulering-stucwerk-schade-beperken-2.jpg)
 
@@ -76,5 +77,3 @@ Niet boos reageren. Niet dreigen. Klanten die goed behandeld worden bij een annu
 ## Minder annuleringen, vollere agenda
 
 Annuleringen horen erbij, maar ze hoeven je bedrijf niet te ontwrichten. Met schriftelijke bevestigingen, aanbetalingen en tussentijds contact breng je het aantal annuleringen terug tot een minimum. De klanten die overblijven zijn serieuzer, betrouwbaarder en aangenamer om mee te werken.
-
-Wil je weten hoe je je hele proces van offerte tot oplevering kunt stroomlijnen? Vraag een [gratis scan](/gratis-scan) aan. Je krijgt inzicht in je werkwijze en concrete verbeterpunten.

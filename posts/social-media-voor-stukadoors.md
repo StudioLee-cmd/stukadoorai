@@ -1,7 +1,8 @@
 ---
 title: "Social Media voor Stukadoors die een Hekel hebben aan Social Media (De \"Luie Methode\")"
-excerpt: "Geen dansjes op TikTok. Gewoon je vakmanschap tonen. Met onze AI bouw je een portfolio op Instagram in 5 seconden per week."
+excerpt: "Geen dansjes op TikTok. Gewoon je vakmanschap tonen. Gebruik voor-en-na-foto’s om zonder veel extra werk een portfolio op Instagram op te bouwen."
 date: "2026-01-15"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/social-media-voor-stukadoors.png"
 tags: ["Social Media", "Branding", "Automatisering"]
@@ -18,14 +19,14 @@ Waarschijnlijk maak je al foto's. Je hebt er honderden op je telefoon staan. Van
 
 Waarom niet? Omdat je 's avonds op de bank zit en geen zin hebt om teksten te bedenken. "Wat moet ik erbij zetten?", "Welke hashtags moet ik gebruiken?", "Hoe werkt die app ook alweer?". Het gedoe houdt je tegen. En dus blijft je Facebookpagina leeg en lijkt het voor de buitenwereld alsof je geen werk hebt.
 
-## De 5-Seconden Workflow van StukadoorAI
+## Van klusfoto naar bericht
 
-Wij hebben het proces gestript tot de absolute essentie. Omdat we weten dat je druk bent. Het kost je letterlijk 5 seconden na een klus. Geen gedoe, geen apps openen, geen teksten typen.
+Begin met twee foto's en een korte beschrijving van het werk.
 - **Stap 1:** Je hebt een mooie kamer opgeleverd. Je pakt je telefoon.
 - **Stap 2:** Je maakt twee foto's (bijvoorbeeld een voor-foto van de kale baksteen en een na-foto van het strakke pleisterwerk).
 - **Stap 3:** Je appt ze naar je AI-assistent via WhatsApp. Gewoon, in de chat die je al hebt. Je typt er misschien bij: "Woonkamer in Utrecht, sausklaar." **Klaar.**
 
-## De Magie: Wat onze AI vervolgens doet
+## Hoe AI kan helpen met het bericht
 
 Zodra jij die foto stuurt, neemt de AI het over. De AI "bekijkt" jouw foto met geavanceerde computervisie. Hij herkent direct wat het is: "Hé, dit is een vers gestucte woonkamer, glad pleisterwerk, klaar om te sausen. Ik zie ook een mooi ornament aan het plafond."
 

@@ -2,6 +2,7 @@
 title: "Concurrentieanalyse voor stukadoors: onderscheid je van de rest"
 excerpt: "Leer hoe je als stukadoor de concurrentie analyseert en je bedrijf laat groeien met slimme positionering."
 date: "2026-03-29"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/concurrentieanalyse-stukadoor-onderscheiden.jpg"
 tags: ["Concurrentie", "Strategie", "Groei"]
@@ -71,5 +72,3 @@ Als je goedkoper bent, wees dan voorzichtig. Te lage prijzen trekken prijsjagers
 5. **Evalueer elk kwartaal** of je positionering nog klopt.
 
 De stukadoors die structureel naar hun markt kijken, zijn de bedrijven die groeien. Het verschil zit niet in harder werken — het zit in slimmer positioneren.
-
-Wil je weten hoe jij scoort ten opzichte van je concurrenten? [Vraag een gratis scan aan](https://www.stukadoorai.nl/gratis-scan) en ontdek je verbeterpunten.

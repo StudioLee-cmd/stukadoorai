@@ -1,14 +1,15 @@
 ---
 title: "Wat is ChatGPT en hoe gebruik je het als stukadoor?"
-excerpt: "ChatGPT kan stukadoors helpen bij offertes, klantcommunicatie en marketing. Maar het is niet genoeg. Lees hoe StukadoorAI verder gaat."
+excerpt: "Zo gebruik je ChatGPT voor offertes, klantcommunicatie en marketing, en herken je welke taken een apart systeem nodig hebben."
 date: "2026-03-07"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/wat-is-chatgpt-en-hoe-gebruik-je-het-als-stukadoor.png"
 tags: ["Tools", "ChatGPT", "Stukadoors"]
 cluster: "tools-uitleg"
 ---
 
-ChatGPT is overal. Miljoenen mensen gebruiken het dagelijks — van studenten tot directeuren. Maar wat kan het concreet voor jou als stukadoor? En waar houdt het op? In dit artikel leggen we uit wat ChatGPT is, hoe je het slim inzet voor je stukadoorsbedrijf, en waarom een gespecialiseerd platform als StukadoorAI meer oplevert.
+ChatGPT is overal. Miljoenen mensen gebruiken het dagelijks — van studenten tot directeuren. Maar wat kan het concreet voor jou als stukadoor? En waar houdt het op? In dit artikel leggen we uit wat ChatGPT is, hoe je het slim inzet voor je stukadoorsbedrijf, en welke taken om een aparte automatisering vragen.
 
 ## Wat is ChatGPT?
 
@@ -37,46 +38,18 @@ ChatGPT is een teksttool. Het doet niets automatisch. Elke keer moet jij:
 
 ChatGPT doet niets zonder dat jij het vraagt. Het automatiseert niets.
 
-## Hoe StukadoorAI verder gaat
+## Welke taken je kunt automatiseren
 
-StukadoorAI is geen chatbot — het is een 20-in-1 platform dat alles automatiseert wat ChatGPT alleen maar kan helpen formuleren:
+Met ChatGPT kun je een tekst voorbereiden die je zelf controleert en verstuurt. Wil je dat iets automatisch gebeurt, dan moet er een proces zijn dat bepaalt wanneer de actie begint en wat er daarna gebeurt.
 
-| Wat | ChatGPT | StukadoorAI |
+| Taak | Zelf voorbereiden | Automatisch laten uitvoeren |
 |-----|---------|-------------|
-| Offerte schrijven | Jij typt, jij kopieert, jij verstuurt | Automatisch gegenereerd en verstuurd |
-| Klantherinnering | Jij schrijft, jij stuurt handmatig | Automatisch via WhatsApp |
-| Reviews verzamelen | Jij moet zelf vragen | Automatisch na elke klus |
-| Social media | Jij maakt tekst, jij plant in | AI genereert en plant automatisch |
-| Telefoon opnemen | Doet ChatGPT niet | AI-telefoniste 24/7 |
-| SEO/vindbaarheid | Doet ChatGPT niet | Ingebouwde SEO-optimalisatie |
-| Chatbot op website | Doet ChatGPT niet | Geïntegreerde chatbot |
+| Offerte schrijven | Tekst opstellen en zelf versturen | Op basis van projectgegevens een offerte maken en versturen |
+| Klantherinnering | Bericht opstellen en zelf sturen | Een WhatsApp-bericht koppelen aan de datum in de agenda |
+| Reviews verzamelen | Zelf om een review vragen | Een verzoek versturen zodra een klus klaar is |
+| Social media | Bijschrift schrijven en zelf plannen | Berichten maken en inplannen |
+| Telefoon en website | Zelf vragen beantwoorden | Een telefonist of chatbot standaardvragen laten opvangen |
 
-Het verschil: ChatGPT is een **hulpmiddel**, StukadoorAI is een **systeem**. Het ene helpt je dingen maken, het andere doet dingen voor je.
-
-## Waarom een managed systeem betere resultaten levert
-
-**Branchekennis** — StukadoorAI begrijpt jouw vak. Het weet dat stucwerk seizoensgebonden pieken kent, dat renovatieklanten anders communiceren dan nieuwbouwklanten, en welke zoektermen potentiële klanten gebruiken. ChatGPT weet dit niet tenzij jij het elke keer vertelt.
-
-**Professionele output** — ChatGPT kan afbeeldingen genereren via DALL-E, maar de resultaten zijn generiek. Een managed systeem levert visuals in jouw huisstijl — consistent en professioneel.
-
-**Compounding effect** — SEO, reviews, social media en AI-vindbaarheid versterken elkaar. Als iemand via Google of ChatGPT zoekt naar "stukadoor in [stad]", verschijnt jouw bedrijf — maar alleen als je structureel werkt aan je online aanwezigheid. Een losse ChatGPT-tekst draagt daar niet aan bij.
-
-Ontdek het verschil in onze [gratis scan](/gratis-scan).
-
-## ChatGPT én StukadoorAI samen
-
-Het goede nieuws: je hoeft niet te kiezen. Veel stukadoors gebruiken ChatGPT voor losse taken — een lastige e-mail formuleren, een projectomschrijving opstellen — en StukadoorAI voor alles wat automatisch moet draaien.
+Geef bij een losse schrijftaak context mee, zoals de gewenste huisstijl, het seizoen en of je voor een renovatie- of nieuwbouwklant schrijft. Werk voor blijvende vindbaarheid ook aan je website, reviews en sociale kanalen.
 
 Lees ook hoe [AI stukadoors helpt bij planning en klantenwerving](/blog/ai-voor-stukadoors-slimmer-plannen-meer-klanten).
-
-## Conclusie
-
-ChatGPT is een krachtige tool die elke stukadoor gratis kan gebruiken. Maar het vervangt geen automatisering — het maakt er onderdeel van uit. Voor een compleet systeem dat je no-shows vermindert, reviews verzamelt, je vindbaarheid verbetert en je marketing draaiende houdt, heb je meer nodig.
-
-## Managed service: jij focust op stucwerk
-
-Met onze managed service hoef je zelf niets te doen. We houden alles draaiend — van je SEO en social media tot je reviews en AI-vindbaarheid. Je hebt alleen een maandelijks gesprek van 15 minuten nodig om op de hoogte te blijven. De rest doen wij.
-
-Geen groei in bereik of AI-vindbaarheid? Het risico ligt 100% bij ons.
-
-Vraag een [gratis scan](/gratis-scan) aan of [plan een adviesgesprek](https://www.studiolee.nl) om te ontdekken wat er mogelijk is.

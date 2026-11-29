@@ -2,6 +2,7 @@
 title: "Meer Google reviews als stukadoor: zo krijg je ze automatisch"
 excerpt: "Google reviews zijn goud waard voor stukadoors. Ontdek hoe je automatisch meer reviews verzamelt — zonder er zelf tijd aan te besteden."
 date: "2026-03-08"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/meer-google-reviews-als-stukadoor.png"
 tags: ["Reviews", "Google", "Automatisering"]
@@ -68,16 +69,12 @@ Reageer altijd binnen 24 tot 48 uur. Houd het persoonlijk, kort en professioneel
 
 Stel je voor: na elke klus wordt er automatisch een WhatsApp-bericht verstuurd naar de klant met een directe link naar je Google reviewpagina. Geen handmatige berichten, geen reminders in je agenda — het systeem doet het voor je.
 
-Dat is precies wat wij bouwen voor stukadoors. Een slim systeem dat:
+Zo kun je het instellen:
 
-- **Automatisch het juiste moment kiest** om een reviewverzoek te sturen
-- **WhatsApp of SMS gebruikt** — het kanaal dat de klant het snelst opent
-- **Een directe link bevat** zodat de klant in 30 seconden een review achterlaat
-- **NFC-kaarten en QR-codes** levert voor fysieke reviewverzoeken
-
-Het resultaat? Stukadoors die dit systeem gebruiken zien gemiddeld 3 tot 5 nieuwe reviews per week binnenkomen — volledig op autopilot.
-
-En het mooiste: je hoeft er maar **15 minuten per maand** aan te besteden. Dat is één kort telefoontje voor een update. De rest regelen wij.
+- Kies het **moment** waarop het reviewverzoek uitgaat.
+- Gebruik **WhatsApp of sms**, afhankelijk van waar de klant het snelst reageert.
+- Zet een **directe link** in het bericht.
+- Gebruik bij de oplevering eventueel een **NFC-kaart of QR-code**.
 
 Lees ook hoe je [meer klanten via Google](/blog/hoe-stukadoors-meer-klanten-vinden-via-google) om je volledige online strategie te versterken.
 

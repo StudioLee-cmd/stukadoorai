@@ -2,6 +2,7 @@
 title: "Leads opvolgen als stukadoor: van aanvraag naar opdracht"
 excerpt: "Je krijgt aanvragen maar ze worden niet allemaal opdrachten. Leer hoe je als stukadoor meer leads omzet in betalende klanten."
 date: "2026-04-05"
+updated: "2026-11-29"
 cluster: "lead-opvolging"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/leads-opvolgen-stukadoor.jpg"
@@ -48,12 +49,10 @@ Waarom koos de klant voor een ander? Te duur? Te laat? Verkeerd materiaal? Als j
 
 Je hoeft dit niet allemaal handmatig te doen. Met de juiste tools draait het op de achtergrond terwijl jij gewoon je werk doet als stukadoor.
 
-Een [AI chatbot](/chatbot) vangt automatisch vragen op en plant afspraken in — ook buiten werktijd. Een [AI telefonist](/voice-ai) zorgt ervoor dat je bereikbaar bent zonder zelf de telefoon op te pakken. En met [automatische review-verzoeken](/reviews) bouw je ondertussen je online reputatie op.
+Een AI chatbot vangt automatisch vragen op en plant afspraken in — ook buiten werktijd. Een AI telefonist zorgt ervoor dat je bereikbaar bent zonder zelf de telefoon op te pakken. En met automatische review-verzoeken bouw je ondertussen je online reputatie op.
 
-Het resultaat? Meer klanten, minder administratie, en een systeem dat draait zonder dat je eraan hoeft te denken. Alles begint met een [gratis scan](/gratis-scan) — we analyseren je huidige situatie en laten zien wat er mogelijk is.
+Het resultaat? Meer klanten, minder administratie, en een systeem dat draait zonder dat je eraan hoeft te denken.
 
 ## Conclusie
 
 Het verschil tussen een stukadoor die het druk heeft en een die het rustig heeft, is vaak niet de kwaliteit van het werk — het is de snelheid en consistentie van de opvolging. Met een paar simpele automatiseringen haal je meer uit dezelfde aanvragen.
-
-Benieuwd hoeveel leads je nu laat liggen? [Vraag een gratis scan aan](/gratis-scan) en ontdek de mogelijkheden.

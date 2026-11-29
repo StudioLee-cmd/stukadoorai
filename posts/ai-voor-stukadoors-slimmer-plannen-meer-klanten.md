@@ -2,6 +2,7 @@
 title: "AI voor stukadoors: slimmer plannen en meer klanten aantrekken"
 excerpt: "Hoe AI stukadoors helpt bij projectplanning, offertes en klantwerving — zodat je meer omzet draait zonder meer uren te maken."
 date: "2026-03-06"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/ai-voor-stukadoors-slimmer-plannen-meer-klanten.png"
 tags: ["AI", "Automatisering", "Stukadoors"]
@@ -37,7 +38,7 @@ AI-planningssoftware bewaakt de volgorde, stuurt automatisch reminders naar onde
 
 Nieuwe klanten vinden stukadoors via Google. Een sterk profiel met veel recente reviews is je beste marketing. Met AI automatiseer je het reviewproces: na elke oplevering ontvangt de klant automatisch een bericht met een link naar je Google-profiel.
 
-StukadoorAI helpt je bovendien met geautomatiseerde sociale media content — zodat je zichtbaar blijft, ook als je niet actief post.
+Je kunt ook berichten voor sociale media automatiseren, zodat je zichtbaar blijft wanneer je zelf niet actief post.
 
 ## In 3 stappen aan de slag
 
@@ -52,5 +53,3 @@ Start klein, meet na 60 dagen en schaal dan op.
 ## Conclusie
 
 Stukadoors die AI inzetten, groeien sneller — niet door harder te werken, maar slimmer. Minder administratie, meer omzet, betere reputatie.
-
-Ontdek hoe StukadoorAI jouw bedrijf versterkt op [stukadoorai.nl](https://www.stukadoorai.nl).

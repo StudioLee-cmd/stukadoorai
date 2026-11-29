@@ -2,6 +2,7 @@
 title: "Online vindbaarheid voor stukadoors: zo kom je bovenaan in Google"
 excerpt: "De meeste stukadoors verliezen elke dag potentiële klanten omdat ze niet gevonden worden online. Dit is hoe je dat oplost — stap voor stap, zonder techkennis."
 date: "2026-03-03"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/hoe-stukadoors-meer-klanten-vinden-via-google.png"
 tags: ["Vindbaarheid", "Google", "Klanten", "Lokale SEO"]
@@ -103,20 +104,13 @@ Mond-tot-mond werkt nog steeds — maar online geeft het meer bereik.
 
 ---
 
-## Wat StukadoorAI voor je regelt
+## Wat je bijhoudt
 
-Je hebt geen tijd om dit allemaal zelf op te zetten. Dat is logisch — je werkt met je handen, niet achter een computer.
-
-StukadoorAI regelt het systeem voor je:
-- **Google Bedrijfsprofiel** ingericht en bijgehouden
-- **Automatische review-opvolging** na elke klus
-- **AI Chatbot** voor leadopvang buiten werktijd
-- **SEO-teksten** per dienst en werkgebied
-- **Rapportage** — hoeveel aanvragen er binnenkomen en via welk kanaal
-
-Meer klanten, zonder extra tijd erin te stoppen. Zo hoort het te werken.
-
-**Benieuwd wat dit voor jouw stukadoorsbedrijf oplevert?** Plan een gratis gesprek via [stukadoorai.nl](https://www.stukadoorai.nl).
+- Richt je **Google Bedrijfsprofiel** in en houd het actueel.
+- Stel **review-opvolging** in na elke klus.
+- Bepaal hoe je **aanvragen buiten werktijd** opvangt.
+- Maak **zoekteksten** per dienst en werkgebied.
+- Houd bij hoeveel **aanvragen** er binnenkomen en via welk kanaal.
 
 ---
 

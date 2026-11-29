@@ -2,6 +2,7 @@
 title: "De nieuwbouwmarkt als stukadoor: zo kom je binnen bij projectontwikkelaars"
 excerpt: "De nieuwbouwmarkt biedt stukadoors grote, langlopende opdrachten. Maar hoe kom je binnen bij projectontwikkelaars en aannemers?"
 date: "2026-03-12"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/nieuwbouwmarkt-stukadoor-projectontwikkelaars.png"
 tags: ["Stukadoor", "Nieuwbouw", "B2B"]
@@ -53,9 +54,5 @@ De eerste opdracht is je examen. Lever precies wat je belooft.
 ## Conclusie
 
 De nieuwbouwmarkt biedt stukadoors de kans om te groeien naar voorspelbare, langlopende projecten. De sleutel is professionalisering.
-
-Met [StukadoorAI](/) helpen we stukadoors bij hun online presentatie en klantwerving. Onze managed service kost slechts 15 minuten van je tijd per maand.
-
-Vraag een [gratis scan](/gratis-scan) aan en ontdek hoe je meer opdrachten binnenhaalt.
 
 Lees ook onze andere artikelen over [online groei voor stukadoors](/blog).

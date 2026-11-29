@@ -2,6 +2,7 @@
 title: "Branding als stukadoor: zo word je de eerste keuze in je regio"
 excerpt: "Branding gaat niet alleen over een logo. Ontdek hoe je als stukadoor een herkenbaar merk opbouwt dat klanten kiezen boven de concurrent."
 date: "2026-03-26"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/branding-stukadoor.png"
 tags: ["branding", "stukadoor", "marketing"]
@@ -90,11 +91,3 @@ Je hoeft geen dure reclamebureau in te huren. Begin met de basis:
 3. Maak professionele foto's van je projecten
 4. Zorg dat je Google Bedrijfsprofiel compleet is
 5. Vraag tevreden klanten om een review
-
-## Hulp nodig?
-
-Bij StukadoorAI helpen we stukadoors met het opbouwen van een professioneel merk dat online opvalt. Van je Google-profiel tot je social media — alles voor slechts 15 minuten per maand van jouw tijd.
-
-Geen groei? Het risico ligt 100% bij ons.
-
-Vraag een [gratis AI-scan](/gratis-scan) aan en ontdek hoe jouw merk er online voor staat.

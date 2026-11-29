@@ -1,7 +1,8 @@
 ---
 title: "Werkspot alternatief voor stukadoor: zelf groeien"
-excerpt: "Ontdek waarom steeds meer stukadoors stoppen met Werkspot en kiezen voor een eigen klantenstroom zonder commissie, met managed service."
+excerpt: "Vergelijk aanvragen via Werkspot met klanten die je stukadoorsbedrijf via je eigen website, Google en reviews vinden."
 date: "2026-03-30"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/werkspot-alternatief-stukadoor.jpg"
 tags: ["Vergelijking", "Werkspot", "Groei"]
@@ -29,55 +30,19 @@ De frustraties stapelen zich op:
 
 ![Glad gepleisterde wand in een modern appartement](/images/blog/werkspot-alternatief-stukadoor-2.jpg)
 
-## StukadoorAI: je eigen klantenstroom opbouwen
+## Zo bouw je een eigen klantenstroom op
 
-Met StukadoorAI draai je het model om. In plaats van te betalen per lead op een platform, bouw je je eigen online aanwezigheid op. Klanten vinden jou via Google, lezen je content, zien je reviews en nemen direct contact op. Geen tussenpersoon, geen commissie.
+In plaats van te betalen per reactie op een aanvraag, bouw je aan je eigen online aanwezigheid. Klanten vinden je via Google, lezen je artikelen, zien je reviews en nemen rechtstreeks contact op.
 
-En het belangrijkste: alles wat je opbouwt is van jou. Je website, je content, je reviews, je klantgegevens — als je ooit zou stoppen, neem je alles mee.
-
-## Werkspot vs StukadoorAI op een rij
-
-| Wat | Werkspot | StukadoorAI |
+| Onderdeel | Via Werkspot | Via je eigen kanalen |
 |---|---|---|
-| Kosten | €15-30 per reactie | Vast maandbedrag |
-| Leads | Gedeeld met 3-5 concurrenten | 100% exclusief |
-| Reviews | Op Werkspot | Op jouw Google-profiel |
-| Vindbaarheid | Via Werkspot | Via jouw eigen website |
-| AI Telefoniste | Nee | Ja — 24/7 bereikbaar |
-| Chatbot | Nee | Ja — leads opvangen |
-| Review automatisering | Nee | Ja — automatisch via WhatsApp |
-| No-show herinneringen | Nee | Ja |
-| SEO blog | Nee | Ja — structurele groei |
-| Social media | Nee | Ja — content planning |
-| Managed service | Nee | Ja — complete ontzorging |
-| Eigenaarschap | Platform is eigenaar | Alles is van jou |
-| Aantal tools | 1 | 25+ |
+| Kosten | €15-30 per reactie | Kosten voor je website en eventuele software |
+| Aanvragen | Gedeeld met 3-5 concurrenten | Een klant neemt zelf rechtstreeks contact op |
+| Reviews | Op Werkspot | Op je eigen Google-profiel |
+| Vindbaarheid | Via Werkspot | Via je eigen website en artikelen |
 
-## Managed service: wij bouwen jouw groei
+## Wat je zelf bijhoudt
 
-Dit is waar StukadoorAI fundamenteel verschilt van Werkspot. Werkspot is een platform — je plaatst een profiel en hoopt op leads. StukadoorAI biedt managed service: een compleet team dat jouw online groei beheert.
+Laat in je portfolio zien welke klussen je doet. Vraag om een review na de oplevering en plan berichten voor sociale media. Een telefonist of chatbot kan vragen opvangen, en automatische berichten kunnen afspraken bevestigen of klanten aan een review herinneren.
 
-Wat dat betekent in de praktijk:
-
-- Wij zetten je AI telefoniste op zodat je nooit een oproep mist
-- Wij schrijven en publiceren blog artikelen die klanten via Google aantrekken
-- Wij automatiseren je review-verzoeken zodat je Google-score stijgt
-- Wij plannen en maken je social media content
-- Wij optimaliseren continu op basis van resultaten
-
-Jouw bijdrage: **15 minuten per maand**. Dat is alles. De rest doen wij. Dat is geen software kopen — dat is een traditioneel marketingbureau vervangen voor een fractie van de prijs.
-
-Als stukadoor wil je beoordeeld worden op je werk, niet op je prijs. Met managed service zorgen wij ervoor dat je portfolio zichtbaar is, je reviews je kwaliteit benadrukken, en klanten je vinden op basis van vakmanschap.
-
-## Wat je opbouwt blijft van jou
-
-Bij Werkspot huur je klanten. Stop je met betalen? Dan verdwijn je. Bij StukadoorAI bouw je iets op dat blijft werken:
-
-- Je blog artikelen blijven ranken in Google
-- Je reviews staan permanent op jouw Google-profiel
-- Je website wordt elke maand sterker
-- Je klantgegevens zijn altijd van jou
-
-Geen groei na drie maanden?
-
-Vraag een [gratis AI-scan](/gratis-scan) aan en ontdek hoeveel je bespaart door te stoppen met Werkspot.
+Stop je met betalen voor reacties op Werkspot, dan stopt dat kanaal. Met eigen kanalen bouw je aan je website, je artikelen, je Google-profiel en je klantenbestand.

@@ -2,6 +2,7 @@
 title: "Je stukadoor-website omzetten in een aanvraagmachine"
 slug: "stukadoor-website-aanvraagmachine"
 date: "2026-03-21"
+updated: "2026-11-29"
 excerpt: "De meeste stukadoor-websites zien er netjes uit maar leveren nauwelijks aanvragen op. Ontdek wat je kunt verbeteren."
 image: "/images/blog/stukadoor-website-aanvraagmachine.png"
 author: "Tim van der Lee"
@@ -85,5 +86,3 @@ Als je website nu twee aanvragen per maand oplevert en je dat naar zes kunt bren
 ## Aan de slag
 
 Je website verbeteren hoeft niet duur te zijn. Begin met een duidelijke call-to-action, een eenvoudig contactformulier en je beste reviews op de homepage. Meet het resultaat en bouw van daaruit verder.
-
-Wil je weten hoe je website er nu voorstaat? [Vraag een gratis scan aan](/gratis-scan) en krijg direct inzicht in je verbeterpunten.

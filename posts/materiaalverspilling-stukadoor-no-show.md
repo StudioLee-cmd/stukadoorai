@@ -2,6 +2,7 @@
 title: "Materiaalverspilling bij no-shows: wat het je als stukadoor kost"
 excerpt: "Bij een no-show verlies je niet alleen tijd. Je verliest ook aangemaakt stucwerk, besteld materiaal en brandstof. Zo beperk je de schade."
 date: "2026-04-12"
+updated: "2026-11-29"
 cluster: "no-shows"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/materiaalverspilling-stukadoor-no-show.jpg"
@@ -45,7 +46,7 @@ Bij twee no-shows per maand: 490 tot 690 euro. Per jaar: bijna 7.000 euro. Dat i
 
 ## Drie maatregelen die het verschil maken
 
-**1. Dubbele bevestiging:** 48 uur en 3 uur voor de klus. Met een [automatisch systeem](/voice-ai) gaan deze vanzelf uit. Klanten die niet reageren bel je: geen reactie = niet gaan.
+**1. Dubbele bevestiging:** 48 uur en 3 uur voor de klus. Met een automatisch systeem gaan deze vanzelf uit. Klanten die niet reageren bel je: geen reactie = niet gaan.
 
 **2. Aanbetaling van 25 procent:** bij klussen boven de 500 euro. Dekt je materiaalkosten als de klant toch annuleert.
 
@@ -54,5 +55,3 @@ Bij twee no-shows per maand: 490 tot 690 euro. Per jaar: bijna 7.000 euro. Dat i
 ## Bereken jouw eigen kosten
 
 Houd een maand bij wat elke no-show je kost. Noteer per geval: reiskilometers, verbruikt materiaal, verloren uren. Na een maand weet je precies hoeveel het je kost en kun je gericht actie ondernemen.
-
-Wil je een compleet overzicht van je bedrijfsefficiency? Vraag een [gratis scan](/gratis-scan) aan.

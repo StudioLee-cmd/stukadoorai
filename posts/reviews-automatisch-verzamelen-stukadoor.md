@@ -2,6 +2,7 @@
 title: "Reviews automatisch verzamelen als stukadoor"
 excerpt: "Ontdek hoe je als stukadoor automatisch meer Google Reviews krijgt na elke klus — met SMS, WhatsApp en slim getimede verzoeken."
 date: "2026-03-31"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/reviews-automatisch-verzamelen-stukadoor.jpg"
 tags: ["Reviews", "Automatisering", "Groei"]
@@ -78,5 +79,3 @@ Google beloont profielen die actief reageren met een hogere positie in de zoekre
 Het einddoel is simpel: een stroom van verse Google Reviews die automatisch binnenkomt na elke afgeronde klus. Geen extra werk, geen awkward moment waarop je om een review moet vragen.
 
 Met automatische SMS-flows en een goed ingevuld Google Bedrijfsprofiel bouw je in een paar maanden een profiel op waar klanten vertrouwen uit halen. En dat vertrouwen vertaalt zich direct in meer offerteaanvragen.
-
-Wil je weten hoe review-automatisering werkt voor jouw stukadoorsbedrijf? Vraag een [gratis AI-scan](/gratis-scan) aan.

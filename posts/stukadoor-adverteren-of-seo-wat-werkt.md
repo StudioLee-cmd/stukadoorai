@@ -2,6 +2,7 @@
 title: "Adverteren of SEO als stukadoor: wat werkt?"
 excerpt: "Google Ads of SEO als stukadoor? Vergelijk kosten, snelheid en resultaat zodat je weet waar je budget het meeste oplevert voor meer opdrachten."
 date: "2026-04-19"
+updated: "2026-11-29"
 cluster: "vindbaarheid"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/stukadoor-adverteren-of-seo-wat-werkt.jpg"
@@ -17,7 +18,7 @@ Je wilt meer opdrachten, maar je hebt geen onbeperkt budget. Investeer je in Goo
 
 **SEO** (zoekmachineoptimalisatie) is het proces om je website organisch hoger te laten ranken. Je betaalt niet per klik, maar het kost tijd om resultaten te zien. Eenmaal op pagina 1 blijf je daar zonder per bezoeker te betalen.
 
-Het verschil in één zin: Ads leveren vandaag bezoekers, [SEO](/seo) levert over drie maanden bezoekers die je daarna gratis blijft krijgen.
+Het verschil in één zin: Ads leveren vandaag bezoekers, SEO levert over drie maanden bezoekers die je daarna gratis blijft krijgen.
 
 ## Wanneer Google Ads de betere keuze is
 
@@ -41,7 +42,7 @@ SEO loont als je bereid bent drie tot zes maanden te investeren:
 
 ![Stukadoor werkplaats met offertemap en gereedschap](/images/blog/stukadoor-adverteren-of-seo-wat-werkt-2.jpg)
 
-Een goed geoptimaliseerde website met regelmatige content en goede [reviews](/reviews) bouwt autoriteit op. Na zes maanden krijg je bezoekers die je niets kosten per klik, en dat effect stapelt.
+Een goed geoptimaliseerde website met regelmatige content en goede reviews bouwt autoriteit op. Na zes maanden krijg je bezoekers die je niets kosten per klik, en dat effect stapelt.
 
 ## De eerlijke vergelijking
 
@@ -55,12 +56,8 @@ Een goed geoptimaliseerde website met regelmatige content en goede [reviews](/re
 
 ## Wat de meeste stukadoors het beste kunnen doen
 
-Als je budget beperkt is: begin met SEO. Zorg dat je [website](/gratis-website) geoptimaliseerd is, publiceer regelmatig content over je vakgebied en verzamel actief Google Reviews. Dat kost tijd maar geen mediabudget.
+Als je budget beperkt is: begin met SEO. Zorg dat je website geoptimaliseerd is, publiceer regelmatig content over je vakgebied en verzamel actief Google Reviews. Dat kost tijd maar geen mediabudget.
 
 Als je budget hebt én snel wilt groeien: combineer beide. Gebruik Ads om de eerste drie maanden direct zichtbaar te zijn terwijl je SEO opbouwt. Zodra je organisch gaat ranken, schaal je de Ads af.
 
-Wat je ook kiest: een website zonder [vindbaarheid](/seo) is geld weggooien. Een advertentie zonder goede landingspagina is klikken betalen die niets opleveren.
-
-## De volgende stap
-
-Wil je weten wat voor jouw stukadoorsbedrijf het beste werkt? Vraag een [gratis scan](/gratis-scan) aan. Je krijgt een eerlijk advies over of Ads, SEO of een combinatie voor jouw situatie het slimst is. Geen verkooppraatje, gewoon een helder overzicht van wat je nu het meeste oplevert.
+Wat je ook kiest: een website zonder vindbaarheid is geld weggooien. Een advertentie zonder goede landingspagina is klikken betalen die niets opleveren.
