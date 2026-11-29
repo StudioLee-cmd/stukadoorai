@@ -61,27 +61,21 @@ De meeste stukadoorsbedrijven zoeken hulp bij:
 
 **Geschikt voor:** Stukadoors met een eigen website die hun conversie willen verhogen.
 
-## StukadoorAI — AI-marketing en klantwerving
+## StukadoorAI — bij de eerste publicatie van dit artikel
 
-StukadoorAI combineert planning, basisfacturatie, automatische reviewverzoeken via WhatsApp, een AI-chatbot en optimalisatie voor Google. Klantwerving draait om vindbaarheid en aanvragen op de eigen site.
-
-**Sterkste punt:** Planning, facturatie, [online vindbaarheid](/blog/hoe-stukadoors-meer-klanten-vinden-via-google) en reviewverzoeken zitten in één systeem.
-
-**Nadeel:** De facturatie is minder diepgaand dan een dedicated boekhoudprogramma als Moneybird — voor complexe BTW-administratie kun je beide combineren.
-
-**Geschikt voor:** Stukadoors die aanvragen voornamelijk via hun eigen website krijgen.
+Toen dit artikel in maart 2026 verscheen, combineerde StukadoorAI planning, basisfacturatie, automatische reviewverzoeken via WhatsApp, een AI-chatbot en optimalisatie voor Google. De facturatie was minder diepgaand dan een boekhoudprogramma als Moneybird. Dit pakket wordt niet meer via deze site aangeboden, dus de vergelijking hieronder gaat over de andere opties. Wat je zelf aan [online vindbaarheid](/blog/hoe-stukadoors-meer-klanten-vinden-via-google) kunt doen, lees je in onze gids.
 
 ## Vergelijking: welke tool past bij jou?
 
-| | Werkspot | Zoofy | Klusio | Moneybird | StukadoorAI |
-|---|---|---|---|---|---|
-| **Nieuwe opdrachten** | ✓ (platform) | ✓ (direct) | ✓ (chatbot) | ✗ | ✓ (SEO + AI) |
-| **Facturatie** | ✗ | ✗ | ✗ | ✓ | Basis |
-| **Review-automatisering** | Beperkt | Beperkt | ✗ | ✗ | ✓ (WhatsApp) |
-| **AI-marketing** | ✗ | ✗ | Deels | ✗ | ✓ |
-| **Exclusieve leads** | Nee | Ja | Ja | n.v.t. | Ja |
-| **Betaalmodel** | Per reactie | Commissie | Vast/maand | Vast/maand | Vast/maand |
+| | Werkspot | Zoofy | Klusio | Moneybird |
+|---|---|---|---|---|
+| **Nieuwe opdrachten** | ✓ (platform) | ✓ (direct) | ✓ (chatbot) | ✗ |
+| **Facturatie** | ✗ | ✗ | ✗ | ✓ |
+| **Review-automatisering** | Beperkt | Beperkt | ✗ | ✗ |
+| **AI-marketing** | ✗ | ✗ | Deels | ✗ |
+| **Exclusieve leads** | Nee | Ja | Ja | n.v.t. |
+| **Betaalmodel** | Per reactie | Commissie | Vast/maand | Vast/maand |
 
 ## Conclusie: combineer slim
 
-Kies op basis van wat je nodig hebt: planning en zichtbaarheid op je eigen site, uitgebreide BTW-administratie met een boekhoudprogramma als Moneybird, of opdrachten via een platform als Werkspot of Zoofy.
+Kies op basis van wat je nodig hebt: opdrachten via een platform als Werkspot of Zoofy, exclusieve aanvragen via je eigen website met een chatbot als Klusio, of uitgebreide BTW-administratie met een boekhoudprogramma als Moneybird. Een boekhoudprogramma combineer je makkelijk met een van de andere opties.
