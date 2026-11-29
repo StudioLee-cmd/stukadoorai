@@ -2,6 +2,7 @@
 title: "Wat moet er op de website van een stukadoor staan?"
 excerpt: "Een stukadoorswebsite hoeft niet ingewikkeld te zijn, maar deze 6 elementen mogen niet ontbreken als je serieuze aanvragen wilt binnenkrijgen."
 date: "2026-04-18"
+updated: "2026-11-29"
 cluster: "website-conversie"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/website-stukadoor-wat-moet-erop.jpg"
@@ -33,13 +34,13 @@ Maak de foto's zelf met je telefoon. Hoeft niet professioneel, moet wel scherp e
 
 Niet een enkele "Diensten" pagina waar alles op staat. Maak aparte pagina's voor "Glad stucwerk", "Spachtelputz", "Sierpleister", "Plafonds stucen" en "Buitenstucwerk." Elke pagina is een apart visitekaartje in Google. Als iemand zoekt op "spachtelputz [stad]", verschijnt jouw specifieke pagina.
 
-Op elke dienstenpagina beschrijf je: wat het is, voor wie het geschikt is, hoe het proces werkt en een prijsindicatie. Voeg een offerteformulier toe onderaan elke pagina zodat de bezoeker niet hoeft te zoeken naar "Contact." Dat verbetert je [vindbaarheid](/seo) en conversie tegelijk.
+Op elke dienstenpagina beschrijf je: wat het is, voor wie het geschikt is, hoe het proces werkt en een prijsindicatie. Voeg een offerteformulier toe onderaan elke pagina zodat de bezoeker niet hoeft te zoeken naar "Contact." Dat verbetert je vindbaarheid en conversie tegelijk.
 
 ![Stucwerk gereedschap en materiaalsamples op een werkblad](/images/blog/website-stukadoor-wat-moet-erop-2.jpg)
 
 ## 4. Google reviews zichtbaar op je website
 
-Bezoekers die je website bekijken, willen bevestiging dat je betrouwbaar bent. [Reviews](/reviews) op je Google profiel helpen, maar reviews die direct op je website staan zijn krachtiger. De bezoeker hoeft niet weg te klikken om ze te lezen.
+Bezoekers die je website bekijken, willen bevestiging dat je betrouwbaar bent. Reviews op je Google profiel helpen, maar reviews die direct op je website staan zijn krachtiger. De bezoeker hoeft niet weg te klikken om ze te lezen.
 
 Embed je beste reviews op je homepage en op je dienstenpagina's. Voeg de naam en het sterrengemiddelde toe. Elke review die een bezoeker leest, brengt diegene dichter bij het invullen van je offerteformulier.
 
@@ -51,12 +52,10 @@ Plaats het formulier op elke pagina, niet alleen op de contactpagina. Als iemand
 
 ## 6. Bereikbaarheid buiten werktijden
 
-Veel potentiele klanten zoeken 's avonds online naar een stukadoor. Ze vergelijken websites, bekijken portfolio's en willen contact opnemen. Maar om 21:00 bel je niet meer. Een [chatbot](/chatbot) op je website vangt deze bezoekers op. Ze kunnen hun vraag stellen en contactgegevens achterlaten. De volgende ochtend heb je warme leads klaarliggen.
+Veel potentiele klanten zoeken 's avonds online naar een stukadoor. Ze vergelijken websites, bekijken portfolio's en willen contact opnemen. Maar om 21:00 bel je niet meer. Een chatbot op je website vangt deze bezoekers op. Ze kunnen hun vraag stellen en contactgegevens achterlaten. De volgende ochtend heb je warme leads klaarliggen.
 
-Overweeg ook een [AI telefonist](/voice-ai) die oproepen opvangt wanneer jij op de steiger staat. Geen gemiste kans meer, ook niet overdag.
+Overweeg ook een AI telefonist die oproepen opvangt wanneer jij op de steiger staat. Geen gemiste kans meer, ook niet overdag.
 
 ## Begin met wat het meest oplevert
 
 Je hoeft niet alles tegelijk te doen. Begin met het toevoegen van voor-en-na foto's en het plaatsen van je telefoonnummer groot bovenaan. Dat kost je een uur en levert direct meer oproepen op. Daarna werk je de dienstenpagina's uit en voeg je het offerteformulier toe.
-
-Nog geen professionele website? Bekijk de mogelijkheden voor een [website op maat](/gratis-website) of vraag een [gratis scan](/gratis-scan) aan om te zien waar je huidige site verbeterd kan worden.

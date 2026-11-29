@@ -2,6 +2,7 @@
 title: "Uurtarief berekenen als stukadoor: welke uren betaalt niemand?"
 slug: uurtarief-berekenen-stukadoor
 date: "2026-11-26"
+updated: "2026-11-29"
 excerpt: "Uurtarief berekenen als stukadoor: tel eerst de uren die niemand betaalt. De rekensom stap voor stap, met twee rekenvoorbeelden om zelf over te doen."
 image: "/images/blog/uurtarief-berekenen-stukadoor.jpg"
 authorSlug: "tim-van-der-lee"
@@ -18,7 +19,7 @@ De meeste stukadoors bepalen hun tarief op gevoel of op wat een collega vraagt. 
 Drie denkfouten komen steeds terug:
 
 1. **Je rekent met werkbare weken in plaats van factureerbare weken.** Vakantie, feestdagen, ziekte en vorstdagen tellen niet mee.
-2. **Je vergeet de uren rond de klus.** Een kijkafspraak van 45 minuten plus 30 minuten rijden is ruim een uur waar geen factuur tegenover staat. Hetzelfde geldt voor elk telefoontje dat je van de steiger haalt; een [AI-telefonist voor stukadoors](/voice-ai) kan die opvangen.
+2. **Je vergeet de uren rond de klus.** Een kijkafspraak van 45 minuten plus 30 minuten rijden is ruim een uur waar geen factuur tegenover staat. Hetzelfde geldt voor elk telefoontje dat je van de steiger haalt; een AI-telefonist voor stukadoors kan die opvangen.
 3. **Je vergelijkt je met een loondienst-uurloon.** Een werknemer krijgt vakantiegeld, pensioen en doorbetaling bij ziekte. Jij betaalt dat allemaal zelf uit je tarief.
 
 Het gevolg: je werkt hard, de agenda is vol, en toch blijft er aan het eind van het jaar minder over dan je dacht.
@@ -104,7 +105,7 @@ Een hoger tarief is niet de enige knop. Je kunt ook het aantal onbetaalde uren v
 1. **Plan je belmomenten.** Neem twee vaste momenten per dag om terug te bellen, bijvoorbeeld om 12.30 uur en om 16.30 uur, in plaats van elke keer van de steiger te komen.
 2. **Laat de telefoon opvangen.** Een AI-telefonist neemt op, vraagt naar de klus en zet de gegevens klaar, zodat jij één keer terugbelt met alle info.
 3. **Laat klanten eerst foto's sturen.** Met foto's vooraf schrap je een deel van de kijkafspraken voor kleine klussen.
-4. **Laat vragen op je website beantwoorden.** Een [chatbot op je site](/chatbot) beantwoordt de vragen die je anders 's avonds via WhatsApp krijgt.
+4. **Laat vragen op je website beantwoorden.** Een chatbot op je site beantwoordt de vragen die je anders 's avonds via WhatsApp krijgt.
 5. **Rijd slimmer.** Plan klussen per regio en haal materiaal één keer per week in plaats van elke dag.
 
 Wil je zien welke van deze stappen je kunt automatiseren, lees dan [hoe je je stukadoorsbedrijf automatiseert](/blog/stukadoorsbedrijf-automatiseren). Elk uur dat je hier terugwint, is een uur dat je op de muur kunt factureren.

@@ -1,10 +1,11 @@
 ---
-title: "De Elite Stukadoor App: Geef je klanten hun eigen \"Klus App\" (En bind B2B klanten)"
-excerpt: "Onderscheid jezelf van de prutsers. Met de Client App in het Elite plan kunnen jouw vaste klanten (Aannemers, woningbouw) zelf meldingen doen en status inzien."
+title: "Een eigen klusapp voor zakelijke klanten als stukadoor"
+excerpt: "Met een klusapp kunnen aannemers en andere vaste klanten zelf meldingen doen en de status van het stucwerk zien."
 date: "2026-02-01"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/elite-stukadoor-app.png"
-tags: ["Elite Plan", "Client App", "Innovatie"]
+tags: ["Client App", "Innovatie"]
 cluster: ""
 ---
 
@@ -16,7 +17,7 @@ Deze partijen hebben vaak tientallen panden of projecten in beheer. Ze worden ge
 
 Stel je voor. Je gaat in gesprek met een grote aannemer in jouw regio die veel renovaties doet. Je zegt niet: "Bel me maar als je een klus hebt." Nee, je pakt je telefoon en zegt: "Hier is mijn eigen app. Als je een woning hebt die gestuct moet worden, maak je een foto in de app, je zet de meters erbij, en wij lossen het op."
 
-Als 'Elite' gebruiker van StukadoorAI bouwen wij een eigen app voor jouw bedrijf (PWA). Met **jouw logo, jouw kleuren en jouw naam**. Jouw klanten kunnen die installeren op hun telefoon. Het lijkt alsof jij tienduizenden euro's in software hebt geïnvesteerd.
+Zo’n app kan een installeerbare webapp (PWA) zijn, met **jouw logo, jouw kleuren en jouw naam**. Klanten installeren die op hun telefoon. Bij de eerste publicatie bouwde StukadoorAI zo’n app in de huisstijl van het bedrijf, uitsluitend als onderdeel van het toenmalige Elite-pakket.
 
 ### Wat kan de klant in de app?
 - **Direct Melden:** Nieuwe klus? Foto maken van de ruimte, m2 doorgeven, gewenste afwerking selecteren en verzenden. Het staat direct in jouw systeem als werkbon. Geen telefoontjes of verloren appjes meer.
@@ -30,5 +31,3 @@ Dit is strategisch goud waard. Dit noemen we een "Lock-In". Een aannemer die jou
 Waarom zou hij teruggaan naar een stukadoor die hij moet bellen, die niet opneemt, waar hij achter de factuur aan moet vangen en waar hij geen overzicht heeft? Dat doet hij niet.
 
 Je maakt jezelf onmisbaar. Je wordt de 'preferred supplier' omdat jij het proces voor hen makkelijker maakt dan wie dan ook. Zo win je met software, in plaats van alleen met je spaan. Je bindt klanten aan je voor de lange termijn.
-
-Deze app is exclusief onderdeel van ons Elite Plan. Wij bouwen hem voor je, helemaal in jouw huisstijl. Jij deelt hem uit aan je beste klanten en ziet je omzet stabiliseren en groeien.

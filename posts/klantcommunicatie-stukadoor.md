@@ -2,6 +2,7 @@
 title: "Klantcommunicatie als stukadoor: van offerte tot oplevering"
 excerpt: "Goede klantcommunicatie onderscheidt de beste stukadoors van de rest. Leer hoe je professioneel communiceert in elke fase van het project."
 date: "2026-03-27"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/klantcommunicatie-stukadoor.png"
 tags: ["klantcommunicatie", "stukadoor", "klanttevredenheid"]
@@ -75,11 +76,3 @@ Zo gaat er niets verloren en hoef je er niet over na te denken. Meer over hoe je
 ## Het resultaat: meer klussen, minder gedoe
 
 Stukadoors die professioneel communiceren winnen meer offertes, krijgen minder klachten en ontvangen betere reviews. Het verschil zit niet in het stucwerk — dat is bij elke ervaren stukadoor goed. Het verschil zit in hoe de klant het proces ervaart.
-
-## Hulp nodig?
-
-Bij StukadoorAI helpen we stukadoors met het professionaliseren van hun klantcommunicatie. Alles voor slechts 15 minuten per maand van jouw tijd.
-
-Geen groei?
-
-Vraag een [gratis AI-scan](/gratis-scan) aan.

@@ -2,6 +2,7 @@
 title: "Stukadoorsbedrijf automatiseren: minder papierwerk, meer stucwerk"
 excerpt: "Stukadoors verliezen gemiddeld 10 uur per week aan administratie. Ontdek welke taken je kunt automatiseren en hoeveel tijd je terugwint."
 date: "2026-04-06"
+updated: "2026-11-29"
 cluster: "no-shows"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/stukadoorsbedrijf-automatiseren.jpg"
@@ -68,5 +69,3 @@ De investering: 40 tot 80 euro per maand aan software. De opbrengst: honderden e
 ## Eerste stap
 
 Begin met wat het meeste oplevert: installeer offertesoftware waarmee je ter plaatse een offerte maakt en laat ondertekenen. Je bespaart direct 3 tot 4 uur per week en maakt een professionelere indruk op je klanten.
-
-Wil je een compleet automatiseringsplan voor jouw stukadoorsbedrijf? [Vraag een gratis scan aan](/gratis-scan) en ontvang een persoonlijk advies. Of ontdek hoe een [AI-telefonist](/voice-ai) je gemiste oproepen opvangt terwijl je aan het werk bent.

@@ -2,6 +2,7 @@
 title: "Stukadoor: bezichtiging overslaan met foto-intake, wanneer werkt het?"
 excerpt: "Voor eenvoudige stukadoorklussen is een bezichtiging vaak overbodig. Dit artikel legt uit welke klussen je met foto-intake kunt offreren, welke juist niet, en hoeveel tijd het bespaart."
 date: "2026-04-20"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/stukadoor-foto-intake-bezichtiging-overslaan.jpg"
 tags: ["Intake", "Foto", "Stukadoor"]
@@ -43,7 +44,7 @@ Drie redenen houden veel stukadoors tegen om foto-intake structureel in te voere
 
 **Angst voor onderscatting van onverwachte situaties.** Een stukadoor die ooit voor 800 euro heeft geoffreerd en vervolgens 1.400 aan onverwacht werk tegenkwam, durft foto-intake niet meer aan.
 
-Elk van deze is oplosbaar. Met een goede [AI chatbot voor stukadoors](/chatbot) die specifiek foto-upload als onderdeel van de intake afdwingt, krijg je structureel goede foto's en komen ze in één centrale plek binnen.
+Elk van deze is oplosbaar. Met een goede AI chatbot voor stukadoors die specifiek foto-upload als onderdeel van de intake afdwingt, krijg je structureel goede foto's en komen ze in één centrale plek binnen.
 
 ## Hoe de chatbot foto's structureel goed krijgt
 
@@ -95,5 +96,3 @@ Twee tot drie weken tot implementatie:
 - **Week 1:** deel je klussen in vijf categorieën en bepaal voor welke een bandbreedte-offerte volstaat
 - **Week 2:** installeer AI chatbot met verplichte foto-upload-flow en koppel met je agenda
 - **Week 3:** zachte live, eerste 20 aanvragen monitoren, bijstellen waar nodig
-
-Wil je dat STUDIOLEE de foto-intake-flow voor jouw stukadoorsbedrijf opzet inclusief categorisering per klustype en agenda-koppeling? Doe onze [gratis AI-scan](/gratis-scan) voor een inschatting van hoeveel uren per week je huidige bezichtigingspraktijk je kost. Binnen vijf minuten concrete cijfers, geen verplichting.

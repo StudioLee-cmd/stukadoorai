@@ -2,6 +2,7 @@
 title: "Seizoensmarketing voor stukadoors: werk plannen rond de seizoenen"
 slug: "seizoensmarketing-stukadoor-planning"
 date: "2026-03-23"
+updated: "2026-11-29"
 excerpt: "Stukadoorswerk is seizoensgebonden. Ontdek hoe je als stukadoor inspeelt op de seizoenen en je agenda het hele jaar door vult."
 image: "/images/blog/seizoensmarketing-stukadoor-planning.png"
 author: "Tim van der Lee"
@@ -63,5 +64,3 @@ Plan deze acties in januari voor het hele jaar. Vijf momenten, vijf acties — b
 Seizoensmarketing is geen extra werk — het is slim plannen. De stukadoor die vooruit communiceert in plaats van afwacht, heeft het hele jaar door een volle agenda.
 
 Begin met de eerstvolgende seizoenswisseling en plan een actie. Het verschil merk je binnen een maand.
-
-Wil je als stukadoor online beter zichtbaar worden? [Vraag een gratis scan aan](/gratis-scan) en ontdek wat er beter kan.

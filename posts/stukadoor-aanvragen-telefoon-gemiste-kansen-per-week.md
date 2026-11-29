@@ -2,6 +2,7 @@
 title: "Stukadoor aanvragen via telefoon: hoeveel kansen mis je per week?"
 excerpt: "Hoeveel offerte-aanvragen gaan verloren omdat je de telefoon niet opneemt? Voor stukadoors is dat aantal vaak hoger dan je denkt. Hier lees je hoe je het in kaart brengt en oplost."
 date: "2026-04-22"
+updated: "2026-11-29"
 cluster: "voice-ai"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/stukadoor-aanvragen-telefoon-gemiste-kansen-per-week.jpg"
@@ -50,7 +51,7 @@ Er zijn drie praktische oplossingen, oplopend in serieusheid.
 
 Je telefoon heeft een functie (of je CRM heeft een koppeling) die bij elke gemiste oproep automatisch een WhatsApp-bericht stuurt naar de beller: "Hoi, je belde net. Ik sta op de klus, maar stuur even een WhatsApp met je vraag, dan reageer ik binnen een uur." Simpel op te zetten, kost bijna niets. Haalt ongeveer 40-50% van de verloren aanvragen terug.
 
-**Oplossing B: een [AI telefonist](/voice-ai) die de oproep aanneemt**
+**Oplossing B: een AI telefonist die de oproep aanneemt**
 
 Een serieuze stap verder. Een AI-telefonist neemt elke oproep aan met jouw bedrijfsnaam, stelt kwalificerende vragen ("wat voor klus, welk adres, wanneer"), noteert alles en stuurt jou een samenvatting via WhatsApp of e-mail. Voor de klant voelt het als een kort, vriendelijk opnamegesprek. Je mist geen enkele aanvraag meer en je filtert direct spam en leveranciers uit je inbox. Werkt 24/7, ook 's avonds en in het weekend als klanten aan het plannen zijn.
 
@@ -64,16 +65,16 @@ Een serieuze opvangstrategie werkt alleen als elk kanaal dezelfde behandeling kr
 
 Wat je daarvoor nodig hebt:
 - Eén centrale inbox waar alle berichten (telefoon, WhatsApp, website-formulier, Facebook) samenkomen
-- Een [chatbot](/chatbot) op je website die 's avonds en in het weekend de intake doet en direct beschikbaarheid laat zien
+- Een chatbot op je website die 's avonds en in het weekend de intake doet en direct beschikbaarheid laat zien
 - Automatische doorzetting van alle aanvragen naar één kanaal (bijvoorbeeld WhatsApp Business) zodat je één plek hebt om te checken
 
 Een stukadoor die dit allemaal los heeft staan, verliest niet alleen aanvragen via de telefoon, maar ook via websiteformulieren die 's avonds binnenkomen en pas ochtend erna gezien worden. Tegen die tijd heeft de klant al een ander gebeld.
 
 ## Wat dit concreet oplevert
 
-Laten we de cijfers pakken. Een stukadoor die nu vier gemiste aanvragen per week oplost met Oplossing B, boekt gemiddeld 1,2 extra klussen per week. Op jaarbasis, gerekend met 44 werkweken, is dat 52 extra geboekte klussen. Tegen een gemiddelde klusprijs van €2.500 is dat €130.000 bruto extra omzet, voor een investering die onder de €100 per maand zit.
+Laten we de cijfers pakken. Een stukadoor die nu vier gemiste aanvragen per week oplost met Oplossing B, boekt gemiddeld 1,2 extra klussen per week. Op jaarbasis, gerekend met 44 werkweken, is dat 52 extra geboekte klussen. Tegen een gemiddelde klusprijs van €2.500 is dat €130.000 bruto extra omzet, vóór je de kosten voor het opvangen en uitvoeren van die klussen aftrekt.
 
-Dat is de ROI-berekening waar de meeste stukadoors niet bij stilstaan omdat ze de aanvragen nooit zagen, pas als je ze gaat meten, wordt duidelijk hoe groot het gat was.
+Door je aanvragen te meten, zie je hoeveel je mist. Zet die omzet naast de kosten om te bepalen of de oplossing voor je bedrijf loont.
 
 ## Hoe je hier in een week mee start
 

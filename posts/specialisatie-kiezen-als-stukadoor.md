@@ -2,6 +2,7 @@
 title: "Specialisatie kiezen als stukadoor: wat werkt echt?"
 excerpt: "Specialisatie als stukadoor kiezen: de vier richtingen met hun winstgevendheid, klantenkring en gereedschapsinvestering — plus hoe je de juiste kiest."
 date: "2026-04-21"
+updated: "2026-11-29"
 cluster: "specialisatie"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/specialisatie-kiezen-als-stukadoor.jpg"
@@ -15,7 +16,7 @@ Deze gids kijkt naar specialisatie als ondernemersbeslissing. Welke vier richtin
 
 Generalistische stukadoors hebben een reëel probleem in Nederland anno nu. De markt is verzadigd met éénmanszaken die "alles kunnen": gladde wanden, spackspuiten, sierpleister, renovatie, nieuwbouw. Op Google, op Marktplaats, op Werkspot — iedereen concurreert op dezelfde breed gestelde zoekwoorden. Het resultaat is prijsdruk naar beneden en een voortdurende race voor elke klus.
 
-Specialisatie doet drie dingen tegelijk. Je marge gaat omhoog omdat je een premium kunt rekenen voor kennis die anderen niet hebben. Je [vindbaarheid op Google](/seo) wordt scherper omdat je een smaller keywordveld domineert in plaats van ergens op pagina drie rond te zwerven. En je werk wordt leuker omdat je gerichter klussen aanneemt die bij je passen.
+Specialisatie doet drie dingen tegelijk. Je marge gaat omhoog omdat je een premium kunt rekenen voor kennis die anderen niet hebben. Je vindbaarheid op Google wordt scherper omdat je een smaller keywordveld domineert in plaats van ergens op pagina drie rond te zwerven. En je werk wordt leuker omdat je gerichter klussen aanneemt die bij je passen.
 
 De valkuil is dat stukadoors vaak specialiseren op vakinhoud ("ik hou van sierpleister") zonder de markt te checken. Dat is een hobby, niet een bedrijfsstrategie. De juiste specialisatie ligt op het snijvlak van drie dingen: wat kun je beter dan gemiddeld, waar is vraag naar in jouw regio, en wat past bij de klantenkring die je wilt.
 
@@ -58,11 +59,11 @@ Realistisch: een beginnende stukadoor kiest vaak gladde wanden of spackspuiten a
 
 Specialiseren zonder je buitenkant aan te passen verspeelt het voordeel. Er zijn drie dingen die moeten meebewegen.
 
-**Je website moet de keuze spiegelen.** Een homepage die over "alles" gaat werkt tegen specialisatie in. Je [website moet duidelijk maken](/gratis-website) welke specialisatie je levert, met voor/na-portfolio en klantverhalen die bij die specialisatie horen. Een losse blog met "ook gladde wanden op aanvraag" kan er altijd nog bij voor de leads die het willen — maar de homepage en de eerste H1 moeten hard focussen.
+**Je website moet de keuze spiegelen.** Een homepage die over "alles" gaat werkt tegen specialisatie in. Je website moet duidelijk maken welke specialisatie je levert, met voor/na-portfolio en klantverhalen die bij die specialisatie horen. Een losse blog met "ook gladde wanden op aanvraag" kan er altijd nog bij voor de leads die het willen — maar de homepage en de eerste H1 moeten hard focussen.
 
-**Je review-strategie moet de specialisatie labelen.** Algemene reviews "top stukadoor, echte vakman" helpen weinig. Reviews die specifiek noemen "tadelakt in badkamer, foutloos uitgevoerd" of "300 m² spackspuiten nieuwbouw Alkmaar" dragen direct bij aan je ranking en trust voor dat specifieke zoekterm. Een [automatische review-flow](/reviews) na elke klus kan specifiek doorvragen naar de uitgevoerde techniek in het verzoek.
+**Je review-strategie moet de specialisatie labelen.** Algemene reviews "top stukadoor, echte vakman" helpen weinig. Reviews die specifiek noemen "tadelakt in badkamer, foutloos uitgevoerd" of "300 m² spackspuiten nieuwbouw Alkmaar" dragen direct bij aan je ranking en trust voor dat specifieke zoekterm. Een automatische review-flow na elke klus kan specifiek doorvragen naar de uitgevoerde techniek in het verzoek.
 
-**Je prijsstelling moet consistent zijn.** Een specialist die op sommige klussen een premium rekent en op andere onder de markt duikt, verwarrt klanten en collega's. Kies een richting en prijs stevig binnen die niche. Meer hierover in [tarieven en ROI](/tarieven) van een gefocust stukadoorsbedrijf.
+**Je prijsstelling moet consistent zijn.** Een specialist die op sommige klussen een premium rekent en op andere onder de markt duikt, verwarrt klanten en collega's. Kies een richting en prijs stevig binnen die niche.
 
 ## Wanneer je NIET moet specialiseren
 
@@ -80,5 +81,3 @@ Een realistisch 90-dagen-plan voor een stukadoor die wil specialiseren:
 - **Week 3-6:** Pas je website en Google-bedrijfsprofiel aan. Voeg voor/na-foto's toe die specifiek bij de gekozen specialisatie horen. Schrijf twee blog-artikelen voor je eigen site die jouw expertise in die niche tonen.
 - **Week 7-10:** Verzamel 10+ reviews die expliciet de specialisatie noemen. Reach out naar 3-5 architecten of aannemers die klanten hebben passend bij je richting.
 - **Week 11-13:** Evalueer. Is het aantal aanvragen voor de specialisatie gestegen? Zo ja, schaal verder. Zo nee, onderzoek waarom — vaak is het een kwestie van niet ver genoeg specialiseren of verkeerde marketing-kanalen.
-
-Wij bouwen het automatisme rondom specialisatie-marketing voor stukadoors in onze managed service. Van website-herinrichting tot gerichte review-flow tot keyword-strategie: alles rondom jouw gekozen niche, zodat de focus door de automatisering heen wordt versterkt in plaats van verwaterd.

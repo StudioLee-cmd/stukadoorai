@@ -2,6 +2,7 @@
 title: "No-shows voorkomen als stukadoor: 7 praktische tips"
 excerpt: "Elke no-show kost je als stukadoor een halve werkdag. Ontdek 7 bewezen methoden om no-shows te voorkomen en je planning vol te houden."
 date: "2026-04-07"
+updated: "2026-11-29"
 cluster: "no-shows"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/no-shows-stukadoor-voorkomen-tips.jpg"
@@ -35,7 +36,7 @@ Stuur twee herinneringen:
 
 Automatische herinneringen via WhatsApp of SMS verminderen no-shows met 40 tot 60 procent. Dat is geen schatting, dat zijn cijfers uit de zorg- en dienstensector die ook voor de bouw opgaan.
 
-Met een [AI-chatbot](/chatbot) op je website kun je dit volledig automatiseren. De chatbot plant de afspraak in, stuurt de bevestiging, en verstuurt de herinneringen. Jij hoeft er niets voor te doen.
+Met een AI-chatbot op je website kun je dit volledig automatiseren. De chatbot plant de afspraak in, stuurt de bevestiging, en verstuurt de herinneringen. Jij hoeft er niets voor te doen.
 
 ## 2. Vraag om een bevestiging, geen eenrichtingsverkeer
 
@@ -127,6 +128,4 @@ Samen reduceer je no-shows van 10 procent naar 2 tot 3 procent. Bij een gemiddel
 
 Het handmatig versturen van herinneringen, bellen voor bevestigingen, en bijhouden van wachtlijsten kost tijd. Tijd die je liever besteedt aan je vak.
 
-De oplossing: automatiseer wat je kunt automatiseren. Een [AI-telefonist](/voice-ai) vangt oproepen op die je mist. Automatische WhatsApp-herinneringen gaan vanzelf de deur uit. En je planning blijft gevuld zonder dat je er zelf achteraan hoeft te zitten.
-
-Wil je weten hoeveel no-shows jouw bedrijf eigenlijk kosten? Vraag een [gratis AI-scan](/gratis-scan) aan en krijg inzicht in je planning, opvolging en de verbeterpunten die direct geld opleveren.
+De oplossing: automatiseer wat je kunt automatiseren. Een AI-telefonist vangt oproepen op die je mist. Automatische WhatsApp-herinneringen gaan vanzelf de deur uit. En je planning blijft gevuld zonder dat je er zelf achteraan hoeft te zitten.

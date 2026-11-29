@@ -2,6 +2,7 @@
 title: "Samenwerken als stukadoor: partnerschappen die klussen opleveren"
 excerpt: "Strategische samenwerkingen met schilders, aannemers en bouwbedrijven helpen stukadoors aan een constante stroom projecten."
 date: "2026-03-28"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/samenwerken-als-stukadoor-partnerschappen.png"
 tags: ["samenwerkingen", "stukadoor", "groei"]
@@ -66,11 +67,3 @@ Vraag partners om een [Google review](/blog/meer-google-reviews-als-stukadoor) t
 ## De kracht van continuiteit
 
 Stukadoors die vaste samenwerkingspartners hebben, hoeven zich minder zorgen te maken over acquisitie. In plaats van maandelijks te zoeken naar nieuwe klanten, komen de klussen via je netwerk binnen. Dat geeft rust en de mogelijkheid om je volledig te richten op vakmanschap. De beste stukadoors zijn niet degenen die het hardst adverteren — het zijn degenen die het sterkste netwerk hebben. Investeer in relaties met schilders, aannemers en architecten. Het kost tijd, maar het rendement is jarenlang.
-
-## Hulp nodig?
-
-Bij StukadoorAI helpen we stukadoors met het opzetten van slimme samenwerkingen en automatisering. Alles voor slechts 15 minuten per maand van jouw tijd.
-
-Geen groei?
-
-Vraag een [gratis AI-scan](/gratis-scan) aan.

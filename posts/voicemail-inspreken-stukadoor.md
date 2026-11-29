@@ -2,6 +2,7 @@
 title: "Voicemail als stukadoor: waarom bellers niet inspreken"
 slug: voicemail-inspreken-stukadoor
 date: "2026-11-28"
+updated: "2026-11-29"
 excerpt: "Voicemail inspreken doen bellers bij een stukadoor zelden. Een tekst die wel werkt, drie voorbeelden en een terugbelroutine die past op de klus."
 image: "/images/blog/voicemail-inspreken-stukadoor.jpg"
 authorSlug: "tim-van-der-lee"
@@ -22,7 +23,7 @@ Vier redenen die je bij jezelf kunt nagaan:
 3. **Een te lange tekst.** Na 20 seconden praten heeft de beller al opgehangen.
 4. **Een volle voicemailbox.** Dan kan hij niet eens inspreken, ook al wil hij dat.
 
-De oplossing is niet één truc, maar een combinatie: een korte tekst die vertrouwen geeft, een vaste terugbelroutine en een berichtje direct na de gemiste oproep. Hoe groot het lek is als je dat niet regelt, lees je in [hoeveel aanvragen een stukadoor per week mist aan de telefoon](/blog/stukadoor-aanvragen-telefoon-gemiste-kansen-per-week). Wil je het helemaal laten opvangen, dan is een [AI-telefonist voor stukadoors](/voice-ai) de stap daarna.
+De oplossing is niet één truc, maar een combinatie: een korte tekst die vertrouwen geeft, een vaste terugbelroutine en een berichtje direct na de gemiste oproep. Hoe groot het lek is als je dat niet regelt, lees je in [hoeveel aanvragen een stukadoor per week mist aan de telefoon](/blog/stukadoor-aanvragen-telefoon-gemiste-kansen-per-week). Een AI-telefonist kan een oproep aannemen als je zelf niet kunt opnemen.
 
 ## Wat een beller in de eerste tien seconden wil horen
 
@@ -96,7 +97,7 @@ Voicemail en een terugbelroutine zijn een goede eerste stap. Toch loop je op een
 2. **Je krijgt meer dan een paar aanvragen per dag.** Dan gaat er bij het terugbellen altijd iets mis.
 3. **Je wilt 's avonds en in het weekend niet bellen.** Terwijl particulieren juist dan tijd hebben om een stukadoor te zoeken.
 
-Op dat punt helpt een telefonist die altijd opneemt, de vragen stelt die jij zou stellen en de aanvraag voor je klaarzet. Wat dat in de praktijk betekent, lees je in [hoe een AI-telefonist een stukadoor bereikbaar houdt](/blog/ai-telefonist-stukadoor-bereikbaar). Komen veel vragen via je website binnen, dan vangt een [chatbot op je website](/chatbot) die op, ook 's avonds.
+Op dat punt helpt een telefonist die altijd opneemt, de vragen stelt die jij zou stellen en de aanvraag voor je klaarzet. Wat dat in de praktijk betekent, lees je in [hoe een AI-telefonist een stukadoor bereikbaar houdt](/blog/ai-telefonist-stukadoor-bereikbaar). Komen veel vragen via je website binnen, dan vangt een chatbot op je website die op, ook 's avonds.
 
 ## Checklist: je bereikbaarheid in vijf minuten getest
 

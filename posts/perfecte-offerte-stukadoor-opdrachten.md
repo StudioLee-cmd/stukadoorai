@@ -2,6 +2,7 @@
 title: "De perfecte offerte als stukadoor: zo win je meer opdrachten"
 excerpt: "Een goede offerte is meer dan een prijs. Ontdek wat erin moet, wat je beter kunt weglaten en hoe je als stukadoor meer klussen binnenhaalt."
 date: "2026-04-14"
+updated: "2026-11-29"
 cluster: "offerte-proces"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/perfecte-offerte-stukadoor-opdrachten.jpg"
@@ -13,7 +14,7 @@ Je hebt de muren bekeken, een inschatting gemaakt en een prijs doorgestuurd. Twe
 
 Dit overkomt stukadoors dagelijks. Niet omdat hun prijs te hoog is, maar omdat hun offerte niet overtuigt. De meeste offertes zijn een kale opsomming: stucwerk woonkamer, totaalprijs, betaalvoorwaarden. Dat is niet genoeg om vertrouwen te wekken bij iemand die drie offertes naast elkaar legt.
 
-Een offerte is je eerste kans om te laten zien dat je een professional bent. En met de juiste opbouw hoeft dat niet meer tijd te kosten. Benieuwd hoe je [tarieven](/tarieven) zich verhouden tot wat de markt vraagt? Dat is precies waar een sterke offerte het verschil maakt.
+Een offerte is je eerste kans om te laten zien dat je een professional bent. En met de juiste opbouw hoeft dat niet meer tijd te kosten.
 
 ## Wat er in elke stukadoor-offerte moet staan
 
@@ -55,9 +56,9 @@ De meeste klanten vragen twee tot vier offertes aan. Ze leggen ze naast elkaar e
 
 **Snelheid.** De eerste offerte die binnenkomt, krijgt de meeste aandacht. Probeer binnen 48 uur te reageren na het eerste contact.
 
-**Professionaliteit.** Een offerte op een schoon template met je logo en contactgegevens oogt betrouwbaarder dan een WhatsApp-berichtje met een prijs. Een [professionele website](/gratis-website) versterkt dat beeld: als de klant je naam googelt na het ontvangen van de offerte, wil je dat ze een verzorgde site zien.
+**Professionaliteit.** Een offerte op een schoon template met je logo en contactgegevens oogt betrouwbaarder dan een WhatsApp-berichtje met een prijs. Een professionele website versterkt dat beeld: als de klant je naam googelt na het ontvangen van de offerte, wil je dat ze een verzorgde site zien.
 
-**Sociale bewijskracht.** Verwijs in je offerte naar je [Google reviews](/reviews). Een zin als "Bekijk onze 4,8 sterren op Google" geeft de klant direct een reden om voor jou te kiezen. Reviews zijn het krachtigste overtuigingsmiddel dat je hebt.
+**Sociale bewijskracht.** Verwijs in je offerte naar je Google reviews. Een zin als "Bekijk onze 4,8 sterren op Google" geeft de klant direct een reden om voor jou te kiezen. Reviews zijn het krachtigste overtuigingsmiddel dat je hebt.
 
 ## Veelgemaakte fouten bij stukadoor-offertes
 
@@ -68,5 +69,3 @@ De meeste klanten vragen twee tot vier offertes aan. Ze leggen ze naast elkaar e
 ## Een goede offerte verkoopt voor je
 
 De beste stukadoors winnen opdrachten niet door de laagste prijs, maar door de duidelijkste offerte. Specificatie, materiaalvermelding, garantie en professionele presentatie doen meer dan €100 van je prijs af te halen.
-
-Wil je weten waar jouw stukadoorsbedrijf kansen laat liggen? Vraag een [gratis scan](/gratis-scan) aan en ontdek hoe je meer opdrachten binnenhaalt, met minder gedoe.

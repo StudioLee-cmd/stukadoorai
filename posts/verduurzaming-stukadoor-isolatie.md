@@ -2,6 +2,7 @@
 title: "Verduurzaming als stukadoor: isolatie en stucwerk als groeikans"
 excerpt: "Ontdek hoe je als stukadoor inspeelt op de verduurzamingsgolf met isolerend stucwerk en duurzame materialen."
 date: "2026-03-20"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/verduurzaming-stukadoor-isolatie.png"
 tags: ["Verduurzaming", "Isolatie", "Groeimarkt"]
@@ -56,4 +57,4 @@ Klanten die zoeken op "gevelisolatie stukadoor" of "isolerend stucwerk" hebben e
 
 ## Conclusie
 
-Verduurzaming is de grootste groeikans voor stukadoors in de komende tien jaar. Met isolerend stucwerk, duurzame materialen en kennis van subsidies onderscheid je je van de concurrentie. Begin met het uitdragen van je expertise — op je website, Google Bedrijfsprofiel en social media. Wil je ontdekken welke groeikansen jouw stukadoorsbedrijf nog laat liggen? Vraag een [gratis scan](/gratis-scan) aan.
+Verduurzaming is de grootste groeikans voor stukadoors in de komende tien jaar. Met isolerend stucwerk, duurzame materialen en kennis van subsidies onderscheid je je van de concurrentie. Begin met het uitdragen van je expertise — op je website, Google Bedrijfsprofiel en social media.

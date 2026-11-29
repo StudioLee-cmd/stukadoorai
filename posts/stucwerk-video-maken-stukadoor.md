@@ -2,6 +2,7 @@
 title: "Stucwerk video maken als stukadoor: filmen voor nieuwe opdrachten"
 slug: stucwerk-video-maken-stukadoor
 date: "2026-11-29"
+updated: "2026-11-29"
 excerpt: "Een stucwerk video maken met je telefoon: vijf shots voor elke klus, filmen tussen het stof en in tien minuten een post die laat zien wat je kunt."
 image: "/images/blog/stucwerk-video-maken-stukadoor.jpg"
 authorSlug: "tim-van-der-lee"
@@ -21,7 +22,7 @@ Drie soorten video's die precies dat laten zien:
 2. **De laatste haal.** Het moment dat je spaan over een vlak gaat en het glad achterlaat. Kort, rustig en herkenbaar.
 3. **Strijklicht over het eindresultaat.** Een lamp schuin langs de wand, terwijl je langzaam langs het vlak loopt.
 
-Wat minder werkt: lange video's van het mengen, het afplakken of het opruimen. Dat is werk, maar geen reden om jou te bellen. Welk kanaal je kiest voor deze video's, lees je in [de platforms voor stukadoors vergeleken](/blog/social-media-stukadoors-zichtbaar). Hier gaat het om wat je filmt en hoe. Hoe een vaste contentplanning met je projectfoto's eruitziet, staat bij [social media voor stukadoors](/social-media).
+Wat minder werkt: lange video's van het mengen, het afplakken of het opruimen. Dat is werk, maar geen reden om jou te bellen. Welk kanaal je kiest en hoe je een vaste contentplanning maakt, lees je in [de socialmediagids voor stukadoors](/blog/social-media-stukadoors-zichtbaar). Hier gaat het om wat je filmt en hoe.
 
 ## Vijf shots die je op elke klus kunt maken
 
@@ -89,7 +90,7 @@ De video laat je werk zien, de tekst maakt het makkelijk om je een bericht te st
 - **Waar was het?** De plaats, zonder adres. Dat helpt lokale kijkers.
 - **Wat kan de kijker doen?** "Ook een plafond dat strak moet? Stuur een bericht met een foto."
 
-Zet je beste video's ook op je Google Bedrijfsprofiel. Google noemt foto's en video's daar als manier om klanten te laten zien wat je aanbiedt. Meer over gevonden worden in je regio lees je bij [SEO voor stukadoors](/seo).
+Zet je beste video's ook op je Google Bedrijfsprofiel. Google noemt foto's en video's daar als manier om klanten te laten zien wat je aanbiedt. Meer over gevonden worden in je regio lees je bij [lokale SEO voor stukadoors](/blog/lokale-seo-stukadoor-meer-opdrachten).
 
 ## Toestemming van de klant en wat je niet laat zien
 

@@ -2,6 +2,7 @@
 title: "Meer klanten als stukadoor: 6 manieren buiten Google om"
 excerpt: "Google is niet de enige manier om aan klanten te komen. Ontdek 6 offline en online strategieën die stukadoors structureel nieuwe opdrachten opleveren."
 date: "2026-04-06"
+updated: "2026-11-29"
 cluster: "lead-opvolging"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/stukadoor-meer-klanten-werven.jpg"
@@ -9,7 +10,7 @@ tags: ["Marketing", "Stukadoor", "Klanten"]
 ---
 ## Niet iedereen zoekt op Google
 
-De meeste stukadoors denken bij marketing meteen aan Google. En ja, [vindbaarheid in Google](/seo) is belangrijk. Maar het is niet de enige manier om aan klanten te komen, en voor veel stukadoors zelfs niet de snelste.
+De meeste stukadoors denken bij marketing meteen aan Google. En ja, vindbaarheid in Google is belangrijk. Maar het is niet de enige manier om aan klanten te komen, en voor veel stukadoors zelfs niet de snelste.
 
 Er zijn minstens zes manieren om structureel nieuwe opdrachten binnen te halen die niets met zoekmachines te maken hebben. En het mooie: de meeste kosten je alleen tijd, geen geld.
 
@@ -47,7 +48,7 @@ Platforms als Werkspot en Zoofy leveren leads tegen betaling. De voordelen zijn 
 - De marge per klus is lager door de leadkosten
 - Je bouwt geen eigen klantbasis op
 
-Gebruik leadplatformen als aanvulling, niet als basis. Investeer het geld dat je verdient via platformen in je eigen [website](/gratis-website) en online aanwezigheid, zodat je op termijn minder afhankelijk wordt.
+Gebruik leadplatformen als aanvulling, niet als basis. Investeer het geld dat je verdient via platformen in je eigen website en online aanwezigheid, zodat je op termijn minder afhankelijk wordt.
 
 ## 5. Lokale netwerken en ondernemersverenigingen
 
@@ -57,9 +58,9 @@ De investering is minimaal: een paar uur per maand. De opbrengst: een netwerk da
 
 ## 6. Reviews als verkoopinstrument
 
-Reviews zijn niet alleen goed voor je Google-positie. Ze zijn ook een verkoopinstrument. Stuur potentiële klanten een link naar je [reviews](/reviews): "Bekijk wat onze klanten zeggen." Dat overtuigt sneller dan elk verkooppraatje.
+Reviews zijn niet alleen goed voor je Google-positie. Ze zijn ook een verkoopinstrument. Stuur potentiële klanten een link naar de reviews op je eigen Google-profiel: "Bekijk wat onze klanten zeggen." Dat overtuigt sneller dan elk verkooppraatje.
 
-Verzamel actief reviews na elke klus. Met een [review-pakket](/review-pakket) gaat dit volledig automatisch via SMS en QR-codes.
+Verzamel actief reviews na elke klus. Stuur bijvoorbeeld automatisch een sms met de reviewlink of geef de klant die link als QR-code.
 
 ## Combineer voor het beste resultaat
 
@@ -69,5 +70,3 @@ Geen enkele strategie werkt alleen. De stukadoors die hun agenda het snelst vull
 - Aannemercontacten voor structurele opdrachten
 - Social media voor naamsbekendheid
 - Reviews voor vertrouwen
-
-Wil je een groeiplan op maat voor jouw stukadoorsbedrijf? [Vraag een gratis scan aan](/gratis-scan) en ontvang binnen 48 uur een concreet advies.

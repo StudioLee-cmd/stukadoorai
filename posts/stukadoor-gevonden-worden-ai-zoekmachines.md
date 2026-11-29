@@ -2,6 +2,7 @@
 title: "Gevonden worden in AI-zoekmachines als stukadoor: ChatGPT, Perplexity en meer"
 excerpt: "Steeds meer klanten zoeken via ChatGPT en Perplexity in plaats van Google. Zo zorg je dat jouw stukadoorsbedrijf ook daar verschijnt."
 date: "2026-04-10"
+updated: "2026-11-29"
 cluster: "vindbaarheid"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/stukadoor-gevonden-worden-ai-zoekmachines.jpg"
@@ -43,7 +44,7 @@ De artikelen op je [blog](/blog) zijn precies dit soort content. Elk artikel ver
 
 ## Stap 3: versterk je Google Bedrijfsprofiel
 
-AI-zoekmachines gebruiken Google Bedrijfsprofiel data als bron voor lokale aanbevelingen. Je bedrijfsnaam, adres, telefoonnummer, openingstijden, diensten en [reviews](/reviews) worden allemaal meegenomen.
+AI-zoekmachines gebruiken Google Bedrijfsprofiel data als bron voor lokale aanbevelingen. Je bedrijfsnaam, adres, telefoonnummer, openingstijden, diensten en reviews worden allemaal meegenomen.
 
 Hoe meer reviews je hebt en hoe hoger je score, hoe vaker AI-tools je noemen bij lokale vragen. Een stukadoor met 40 reviews en 4.8 sterren wordt vaker aanbevolen dan een stukadoor met 3 reviews.
 
@@ -63,6 +64,6 @@ Als je niet genoemd wordt, is dat een teken dat je online aanwezigheid niet ster
 
 ## Conclusie: bereid je voor op de nieuwe zoekwereld
 
-AI-zoekmachines zijn de toekomst van hoe klanten bedrijven vinden. De stukadoors die nu investeren in [SEO](/seo) dat werkt voor zowel Google als AI-tools, hebben straks een onhaalbare voorsprong.
+AI-zoekmachines zijn de toekomst van hoe klanten bedrijven vinden. De stukadoors die nu investeren in SEO dat werkt voor zowel Google als AI-tools, hebben straks een onhaalbare voorsprong.
 
-Een sterke [SEO-basis](/seo) is voorwaarde voor zichtbaarheid in zowel Google als AI-tools. Wil je weten hoe jouw bedrijf scoort in AI-zoekmachines? Vraag een [gratis scan](/gratis-scan) aan en we checken het voor je.
+Een sterke SEO-basis is voorwaarde voor zichtbaarheid in zowel Google als AI-tools.

@@ -2,6 +2,7 @@
 title: "Personeel vinden als stukadoor: zo werf je vakmensen via social media"
 slug: stukadoor-personeel-vinden-social-media
 date: "2026-11-27"
+updated: "2026-11-29"
 excerpt: "Meer werk dan handen? Zo vind je als stukadoor personeel via Facebook, Instagram en TikTok: wat je laat zien, wat je eerlijk vermeldt en hoe je snel opvolgt."
 image: "/images/blog/stukadoor-personeel-vinden-social-media.jpg"
 authorSlug: "tim-van-der-lee"
@@ -21,7 +22,7 @@ Waarom de klassieke vacature tekortschiet:
 - Hij staat een maand online en verdwijnt dan, terwijl werven nooit ophoudt.
 - Hij laat niets zien van hoe het werk bij jou echt is.
 
-Op [social media voor stukadoors](/social-media) heb je die beperkingen niet. Je laat elke week zien wie je bent, en de vakman die over 3 maanden toe is aan iets anders, kent je dan al.
+Op sociale media heb je die beperkingen niet. Je laat elke week zien wie je bent, en de vakman die over 3 maanden toe is aan iets anders, kent je dan al.
 
 ## Wat een vakman wil zien voordat hij reageert
 
@@ -110,7 +111,7 @@ Op 1 dag zie je meer dan in 3 gesprekken: hoe strak hij zet, hoe hij met de klan
 
 ### Bereikbaar blijven voor kandidaten
 
-Reacties lopen ook mis omdat je overdag niet opneemt. Een vakman die over de vacature belt en 3 keer je voicemail krijgt, haakt af. Een [AI-telefonist die opneemt als jij op de steiger staat](/voice-ai) noteert naam, nummer en ervaring, zodat jij om 16.30 uur gericht terugbelt.
+Reacties lopen ook mis omdat je overdag niet opneemt. Een vakman die over de vacature belt en 3 keer je voicemail krijgt, haakt af. Een AI-telefonist die opneemt als jij op de steiger staat noteert naam, nummer en ervaring, zodat jij om 16.30 uur gericht terugbelt.
 
 ## Deze week beginnen
 

@@ -2,6 +2,7 @@
 title: "Sneller offertes versturen als stukadoor: meer opdrachten binnenhalen"
 excerpt: "De snelste stukadoor wint de klus, niet de goedkoopste. Lees hoe je je offerteproces stroomlijnt en daardoor meer opdrachten binnenhaalt."
 date: "2026-04-08"
+updated: "2026-11-29"
 cluster: "lead-opvolging"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/stukadoor-snel-offerte-versturen-tips.jpg"
@@ -92,7 +93,7 @@ Stuur na elke offerte automatisch een opvolging:
 - **Na 5 dagen:** "Wilde even checken of de offerte nog actueel is voor je. Mocht je twijfels hebben of een aanpassing willen, hoor ik het graag."
 - **Na 10 dagen:** "Geen reactie meer nodig. Mocht je later in het jaar iets willen laten doen, ik help graag."
 
-Je kunt dit handmatig doen, maar dan vergeet je het na drie weken. Met een [chatbot](/chatbot) of een eenvoudige automatisering loopt dit volledig vanzelf en mis je nooit meer een opvolging.
+Je kunt dit handmatig doen, maar dan vergeet je het na drie weken. Met een chatbot of een eenvoudige automatisering loopt dit volledig vanzelf en mis je nooit meer een opvolging.
 
 ## Wat een snellere offerte je oplevert
 
@@ -120,5 +121,3 @@ De oplossing: doe het in kleine stappen. Maak deze week één offerte-sjabloon. 
 3. **Beantwoord elke nieuwe aanvraag binnen 24 uur** — geen uitzonderingen
 
 Snelheid wint, altijd. Niet de beste stukadoor van de stad krijgt de klus, maar de stukadoor die het eerst reageert.
-
-Wil je weten waar je nu kansen laat liggen in je offerteproces? Vraag een [gratis AI-scan](/gratis-scan) aan en krijg binnen 24 uur een helder overzicht van wat er beter kan.

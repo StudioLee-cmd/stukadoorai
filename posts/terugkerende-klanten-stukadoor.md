@@ -2,6 +2,7 @@
 title: "Terugkerende klanten als stukadoor: van eenmalig naar vast contact"
 excerpt: "De meeste stukadoors zien hun klanten maar één keer. Ontdek hoe je van eenmalige opdrachten vaste klantrelaties maakt."
 date: "2026-03-13"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/terugkerende-klanten-stukadoor.png"
 tags: ["Klantbehoud", "Strategie", "Groei"]
@@ -75,5 +76,3 @@ Tel daar de doorverwijzingen bij op. Als elke terugkerende klant gemiddeld één
 Klantbehoud is voor stukadoors geen luxe — het is de meest rendabele groeistrategie die er is. Het vraagt geen grote investering, maar wel consistentie: een goede eerste indruk, een review na de klus, periodiek contact, en het makkelijk maken om door te verwijzen.
 
 Begin deze week. Stuur die ene klant van vorige maand een berichtje. Vraag hoe het gaat. Het kost je 30 seconden — en het kan je duizenden euro's opleveren.
-
-Wil je hulp bij het automatiseren van klantcontact en opvolging? Bekijk wat [StukadoorAI](/) voor je kan betekenen.

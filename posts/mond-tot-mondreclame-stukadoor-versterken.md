@@ -2,6 +2,7 @@
 title: "Mond-tot-mondreclame als stukadoor versterken: 5 slimme manieren"
 excerpt: "Mond-tot-mondreclame is de beste marketing voor stukadoors. Maar het gaat niet meer vanzelf. Zo versterk je het digitaal."
 date: "2026-03-11"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/mond-tot-mondreclame-stukadoor-versterken.png"
 tags: ["Stukadoor", "Mond-tot-mond", "Klantwerving"]
@@ -86,9 +87,5 @@ De drempel is zo laag dat klanten het ter plekke doen — voordat ze het vergete
 ## Conclusie
 
 Mond-tot-mondreclame is niet dood — het is gedigitaliseerd. De stukadoor die zijn tevreden klanten makkelijk maakt om hem aan te bevelen — via WhatsApp, Google reviews en social media — bouwt een zelfversterkend systeem dat elke maand meer klanten oplevert.
-
-Met [StukadoorAI](/) automatiseren we je reviewverzoeken, klantcommunicatie en social media. Onze managed service kost slechts 15 minuten van je tijd per maand.
-
-Vraag een [gratis scan](/gratis-scan) aan en ontdek hoe je meer klanten via aanbevelingen krijgt.
 
 Lees ook onze andere artikelen over [online groei voor stukadoors](/blog).

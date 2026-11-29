@@ -2,6 +2,7 @@
 title: "Review timing als stukadoor: het perfecte moment om klanten om een review te vragen"
 excerpt: "Het juiste moment om een review te vragen als stukadoor maakt het verschil tussen 5 en 50 Google reviews. Zo kies je het perfecte moment."
 date: "2026-04-09"
+updated: "2026-11-29"
 cluster: "review-automatisering"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/review-timing-stukadoor-perfecte-moment-vragen.jpg"
@@ -19,7 +20,7 @@ Dat moment is wanneer de klant het meest tevreden is. Bij stukadoorwerk is dat s
 
 Bij stukadoorwerk is het gouden moment direct na de oplevering. De klant loopt door de kamer, ziet de gladde wanden, voelt de kwaliteit. Dit is het moment van maximale tevredenheid. Een dag later is het alweer normaal. Een week later denken ze er niet meer aan.
 
-Vraag de review op de dag van oplevering. Niet mondeling en hopen dat ze het onthouden. Stuur dezelfde avond een WhatsApp-bericht: "Het stucwerk in je woonkamer is klaar. We hopen dat je er blij mee bent! Zou je een korte [review](/reviews) willen achterlaten? Het helpt andere klanten ons te vinden."
+Vraag de review op de dag van oplevering. Niet mondeling en hopen dat ze het onthouden. Stuur dezelfde avond een WhatsApp-bericht: "Het stucwerk in je woonkamer is klaar. We hopen dat je er blij mee bent! Zou je een korte review willen achterlaten? Het helpt andere klanten ons te vinden: [link]."
 
 Dat bericht bevat een directe link naar je Google review-pagina. De klant tikt erop, schrijft twee zinnen, en je hebt een vijfsterrenreview.
 
@@ -37,7 +38,7 @@ Het probleem met handmatig reviews vragen is dat je het vergeet. Na een drukke d
 
 Een automatisch systeem stuurt het reviewverzoek voor je. Zodra je een klus als afgerond markeert in je planning, gaat het bericht eruit. Geen actie van jou nodig, geen gemiste kansen.
 
-De [review-automatisering](/reviews) past de timing aan op het type klus. Stucwerk in een woonkamer: bericht dezelfde avond. Buitengevels: bericht de volgende ochtend (de klant wil het resultaat bij daglicht zien). Grote renovaties: bericht een dag later (de klant heeft even nodig om alles in zich op te nemen).
+Stel de timing in op het type klus. Stucwerk in een woonkamer: bericht dezelfde avond. Buitengevels: bericht de volgende ochtend (de klant wil het resultaat bij daglicht zien). Grote renovaties: bericht een dag later (de klant heeft even nodig om alles in zich op te nemen).
 
 ## Wat zeg je in je reviewverzoek
 
@@ -58,5 +59,3 @@ Dat getal maakt een enorm verschil op Google Maps. Stukadoors met 50 of meer rev
 ## Conclusie: het juiste moment maakt het verschil
 
 Review timing is geen bijzaak. Het is het verschil tussen een Google-profiel met 5 reviews en een met 50. Vraag op de dag van oplevering, automatiseer het verzoek, en houd het persoonlijk. Het kost je niets en levert je meetbaar meer klussen op.
-
-Wil je weten hoe automatische review-verzoeken werken voor jouw stukadoorsbedrijf? Vraag een [gratis scan](/gratis-scan) aan en ontdek de mogelijkheden.

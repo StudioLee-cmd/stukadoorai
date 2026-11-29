@@ -2,6 +2,7 @@
 title: "Email marketing voor stukadoors: herhaalopdrachten via slim klantcontact"
 slug: "email-marketing-stukadoor-herhaalopdrachten"
 date: "2026-03-22"
+updated: "2026-11-29"
 excerpt: "De meeste stukadoors laten klanten na de klus links liggen. Met simpele email marketing blijf je top-of-mind en genereer je herhaalopdrachten."
 image: "/images/blog/email-marketing-stukadoor-herhaalopdrachten.png"
 author: "Tim van der Lee"
@@ -70,5 +71,3 @@ Wat je nodig hebt:
 Email marketing voor stukadoors hoeft niet ingewikkeld te zijn. Begin met je bestaande klantenlijst, stuur eens per maand een korte mail met een tip of een mooi project, en kijk wat er gebeurt.
 
 De meeste stukadoors die dit drie maanden volhouden, krijgen hun eerste herhaalklus via email. Dat is de bevestiging dat het werkt.
-
-Wil je je online zichtbaarheid als stukadoor verbeteren? [Vraag een gratis scan aan](/gratis-scan) en ontdek de mogelijkheden.

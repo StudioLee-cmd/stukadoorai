@@ -2,6 +2,7 @@
 title: "Beste software voor stukadoors 2026: tools vergeleken"
 excerpt: "Welke software past bij jouw stukadoorsbedrijf? Een eerlijke vergelijking van de beste tools voor stukadoors in 2026."
 date: "2026-03-07"
+updated: "2026-11-29"
 authorSlug: "tim-van-der-lee"
 image: "/images/blog/beste-software-voor-stukadoors-2026.png"
 tags: ["Software", "Vergelijking", "Tools"]
@@ -60,27 +61,21 @@ De meeste stukadoorsbedrijven zoeken hulp bij:
 
 **Geschikt voor:** Stukadoors met een eigen website die hun conversie willen verhogen.
 
-## StukadoorAI — AI-marketing en klantwerving
+## StukadoorAI — bij de eerste publicatie van dit artikel
 
-[StukadoorAI](/) is een compleet AI-systeem: planning, facturatie, automatische reviews via WhatsApp, AI-chatbot en optimalisatie voor Google — alles op autopilot. In plaats van leads kopen zorgt het systeem dat klanten jóú vinden.
-
-**Sterkste punt:** Compleet systeem met AI: planning, facturatie, [online vindbaarheid](/blog/hoe-stukadoors-meer-klanten-vinden-via-google), reviews en leadgeneratie — alles op autopilot.
-
-**Nadeel:** De facturatie is minder diepgaand dan een dedicated boekhoudprogramma als Moneybird — voor complexe BTW-administratie kun je beide combineren.
-
-**Geschikt voor:** Stukadoors die onafhankelijk willen groeien zonder afhankelijk te zijn van klussenplatformen.
+Toen dit artikel in maart 2026 verscheen, combineerde StukadoorAI planning, basisfacturatie, automatische reviewverzoeken via WhatsApp, een AI-chatbot en optimalisatie voor Google. Het pakket kostte een vast bedrag per maand. Via Google en AI hielp het exclusieve aanvragen binnen te halen die rechtstreeks bij het bedrijf terechtkwamen. De facturatie was minder diepgaand dan een boekhoudprogramma als Moneybird. Dit pakket wordt niet meer via deze site aangeboden, dus de vergelijking hieronder gaat over de andere opties. Wat je zelf aan [online vindbaarheid](/blog/hoe-stukadoors-meer-klanten-vinden-via-google) kunt doen, lees je in onze gids.
 
 ## Vergelijking: welke tool past bij jou?
 
-| | Werkspot | Zoofy | Klusio | Moneybird | StukadoorAI |
-|---|---|---|---|---|---|
-| **Nieuwe opdrachten** | ✓ (platform) | ✓ (direct) | ✓ (chatbot) | ✗ | ✓ (SEO + AI) |
-| **Facturatie** | ✗ | ✗ | ✗ | ✓ | Basis |
-| **Review-automatisering** | Beperkt | Beperkt | ✗ | ✗ | ✓ (WhatsApp) |
-| **AI-marketing** | ✗ | ✗ | Deels | ✗ | ✓ |
-| **Exclusieve leads** | Nee | Ja | Ja | n.v.t. | Ja |
-| **Betaalmodel** | Per reactie | Commissie | Vast/maand | Vast/maand | Vast/maand |
+| | Werkspot | Zoofy | Klusio | Moneybird |
+|---|---|---|---|---|
+| **Nieuwe opdrachten** | ✓ (platform) | ✓ (direct) | ✓ (chatbot) | ✗ |
+| **Facturatie** | ✗ | ✗ | ✗ | ✓ |
+| **Review-automatisering** | Beperkt | Beperkt | ✗ | ✗ |
+| **AI-marketing** | ✗ | ✗ | Deels | ✗ |
+| **Exclusieve leads** | Nee | Ja | Ja | n.v.t. |
+| **Betaalmodel** | Per reactie | Commissie | Vast/maand | Vast/maand |
 
 ## Conclusie: combineer slim
 
-De beste aanpak: [StukadoorAI](/) voor je complete bedrijfsvoering — planning, facturatie, vindbaarheid en reviews. Combineer eventueel met Moneybird voor uitgebreide BTW-administratie, en Werkspot of Zoofy voor directe opdrachten.
+Kies op basis van wat je nodig hebt: opdrachten via een platform als Werkspot of Zoofy, exclusieve aanvragen via je eigen website met een chatbot als Klusio, of uitgebreide BTW-administratie met een boekhoudprogramma als Moneybird. Een boekhoudprogramma combineer je makkelijk met een van de andere opties.
