@@ -73,7 +73,7 @@ Zo kun je het instellen:
 
 - Kies het **moment** waarop het reviewverzoek uitgaat.
 - Gebruik **WhatsApp of sms**, afhankelijk van waar de klant het snelst reageert.
-- Zet een **directe link** in het bericht.
+- Zet een **directe link** in het bericht, zodat de klant in ongeveer 30 seconden een review kan achterlaten.
 - Gebruik bij de oplevering eventueel een **NFC-kaart of QR-code**.
 
 Lees ook hoe je [meer klanten via Google](/blog/hoe-stukadoors-meer-klanten-vinden-via-google) om je volledige online strategie te versterken.

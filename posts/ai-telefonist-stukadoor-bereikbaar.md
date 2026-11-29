@@ -52,7 +52,7 @@ De chatbot werkt ook overdag als aanvulling op de AI telefonist. Klanten die lie
 
 ## Wat het kost versus wat het oplevert
 
-Een AI telefonist kost een fractie van wat een menselijke telefonist of receptioniste kost. Zet de maandkosten af tegen de waarde van de klussen die je dankzij die opvang kunt aannemen. In het rekenvoorbeeld hierboven is één stucklus gemiddeld 800 euro.
+Een AI telefonist kost een fractie van wat een menselijke telefonist of receptioniste kost. In het rekenvoorbeeld hierboven is één stucklus gemiddeld 800 euro. Als de opbrengst van zo’n extra klus na uitvoeringskosten hoger is dan de maandkosten van de telefonist, dekt die klus de investering voor die maand.
 
 Vergelijk dat met het alternatief: een parttime medewerker inhuren om de telefoon te beantwoorden kost al snel 1.000 tot 1.500 euro per maand inclusief werkgeverslasten. En die medewerker is er niet om 7:00 's ochtends of om 20:00 's avonds wanneer veel klanten bellen.
 

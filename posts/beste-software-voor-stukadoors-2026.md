@@ -63,7 +63,7 @@ De meeste stukadoorsbedrijven zoeken hulp bij:
 
 ## StukadoorAI — bij de eerste publicatie van dit artikel
 
-Toen dit artikel in maart 2026 verscheen, combineerde StukadoorAI planning, basisfacturatie, automatische reviewverzoeken via WhatsApp, een AI-chatbot en optimalisatie voor Google. De facturatie was minder diepgaand dan een boekhoudprogramma als Moneybird. Dit pakket wordt niet meer via deze site aangeboden, dus de vergelijking hieronder gaat over de andere opties. Wat je zelf aan [online vindbaarheid](/blog/hoe-stukadoors-meer-klanten-vinden-via-google) kunt doen, lees je in onze gids.
+Toen dit artikel in maart 2026 verscheen, combineerde StukadoorAI planning, basisfacturatie, automatische reviewverzoeken via WhatsApp, een AI-chatbot en optimalisatie voor Google. Het pakket kostte een vast bedrag per maand. Via Google en AI hielp het exclusieve aanvragen binnen te halen die rechtstreeks bij het bedrijf terechtkwamen. De facturatie was minder diepgaand dan een boekhoudprogramma als Moneybird. Dit pakket wordt niet meer via deze site aangeboden, dus de vergelijking hieronder gaat over de andere opties. Wat je zelf aan [online vindbaarheid](/blog/hoe-stukadoors-meer-klanten-vinden-via-google) kunt doen, lees je in onze gids.
 
 ## Vergelijking: welke tool past bij jou?
 

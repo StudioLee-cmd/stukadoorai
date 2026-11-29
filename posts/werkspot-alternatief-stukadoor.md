@@ -41,6 +41,8 @@ In plaats van te betalen per reactie op een aanvraag, bouw je aan je eigen onlin
 | Reviews | Op Werkspot | Op je eigen Google-profiel |
 | Vindbaarheid | Via Werkspot | Via je eigen website en artikelen |
 
+Bij de eerste publicatie beschreef dit artikel ook het toenmalige pakket van StukadoorAI. Dat had een vast maandbedrag en aanvragen via de eigen kanalen waren exclusief voor het bedrijf. Het pakket combineerde 25 of meer functies, waaronder een AI-telefonist die dag en nacht opnam, een chatbot voor aanvragen, automatische WhatsApp-reviewverzoeken en afspraakherinneringen. De beheerde dienst verzorgde blogartikelen, plande en maakte socialmediaberichten en stelde die aanpak bij op basis van de resultaten, met een maandelijks gesprek van 15 minuten. Werkspot was in die vergelijking gericht op aanvragen via zijn platform. De website, artikelen, reviews en klantgegevens bleven bij het bedrijf.
+
 ## Wat je zelf bijhoudt
 
 Laat in je portfolio zien welke klussen je doet. Vraag om een review na de oplevering en plan berichten voor sociale media. Een telefonist of chatbot kan vragen opvangen, en automatische berichten kunnen afspraken bevestigen of klanten aan een review herinneren.

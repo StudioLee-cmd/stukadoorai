@@ -28,6 +28,8 @@ En wat krijg je daarvoor? Dan heb je iemand die er is van maandag tot woensdag, 
 
 Een AI-telefonist kan oproepen ook buiten kantooruren aannemen en meerdere bellers tegelijk te woord staan. Software kan terugkerende kantoortaken uitvoeren, zoals het boeken van afspraken.
 
+Het Elite-pakket van StukadoorAI uit de oorspronkelijke vergelijking was maandelijks opzegbaar.
+
 ## Wanneer iemand moet meekijken
 
 Iemand moet de regels voor planning instellen en controleren of het systeem doet wat je nodig hebt. Vergelijk daarom de kosten van een medewerker met de kosten van de software én de tijd die nodig blijft voor inrichting en toezicht.

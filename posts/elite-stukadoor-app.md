@@ -17,7 +17,7 @@ Deze partijen hebben vaak tientallen panden of projecten in beheer. Ze worden ge
 
 Stel je voor. Je gaat in gesprek met een grote aannemer in jouw regio die veel renovaties doet. Je zegt niet: "Bel me maar als je een klus hebt." Nee, je pakt je telefoon en zegt: "Hier is mijn eigen app. Als je een woning hebt die gestuct moet worden, maak je een foto in de app, je zet de meters erbij, en wij lossen het op."
 
-Zo’n app kan een installeerbare webapp (PWA) zijn, met **jouw logo, jouw kleuren en jouw naam**. Klanten installeren die op hun telefoon.
+Zo’n app kan een installeerbare webapp (PWA) zijn, met **jouw logo, jouw kleuren en jouw naam**. Klanten installeren die op hun telefoon. Bij de eerste publicatie bouwde StukadoorAI zo’n app in de huisstijl van het bedrijf, uitsluitend als onderdeel van het toenmalige Elite-pakket.
 
 ### Wat kan de klant in de app?
 - **Direct Melden:** Nieuwe klus? Foto maken van de ruimte, m2 doorgeven, gewenste afwerking selecteren en verzenden. Het staat direct in jouw systeem als werkbon. Geen telefoontjes of verloren appjes meer.

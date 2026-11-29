@@ -38,7 +38,7 @@ Met een AI-telefonist kun je meerdere oproepen tegelijk opvangen. Tijdens het af
 Veel ondernemers denken dat AI hun vakmanschap wil vervangen. Dat is onzin. Een robot kan (voorlopig) niet tippen aan het gevoel van een vakman die een muur sausklaar maakt. Het gaat om het vervangen van het dure, trage kantoorwerk. Het artikel gaat over drie soorten kantoorwerk die je deels kunt automatiseren:
 - **De Telefoniste/Planner:** Een kracht op kantoor kost je al snel €35.000 per jaar. Een AI-telefonist kan 24/7 opnemen, afspraken plannen en vragen over m²-prijzen, droogtijden en voorbereiding beantwoorden.
 - **Het Marketingbureau:** Wil je meer exclusieve klussen, zoals beton ciré of lijstwerk? Vroeger betaalde je een bureau €1.500 per maand. AI-tools kunnen foto’s van afgerond werk op Instagram plaatsen en helpen bij het schrijven van blogs.
-- **De Boekhouder (deels):** Natuurlijk heb je een boekhouder nodig. Maar het dagelijkse werk? Een facturatiekoppeling kan na oplevering automatisch een factuur versturen.
+- **De Boekhouder (deels):** Natuurlijk heb je een boekhouder nodig. Maar het dagelijkse werk? Software kan bonnen verwerken en na oplevering automatisch een factuur versturen.
 
 ## Waarom het een No-Brainer is voor elke stukadoor
 

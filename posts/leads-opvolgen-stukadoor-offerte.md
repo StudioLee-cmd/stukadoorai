@@ -24,7 +24,7 @@ Na het versturen van je offerte:
 
 **Stap 3 (dag 10):** Laatste bericht: "Heeft u al een keuze gemaakt? Ik hoor het graag zodat ik mijn planning kan bijwerken." Dit laat zien dat je professioneel en druk bent — wat de urgentie verhoogt.
 
-Na drie contactmomenten zonder reactie parkeer je de aanvraag. Zet de drie momenten in een vast opvolgschema, zodat je er geen vergeet.
+Na drie contactmomenten zonder reactie parkeer je de aanvraag. Zet de drie momenten in een vast opvolgschema. Een geautomatiseerd systeem kan de opvolgberichten op die momenten versturen.
 
 ![Professioneel stukadoorsgereedschap op schone werkplek](/images/blog/leads-opvolgen-stukadoor-offerte-2.jpg)
 

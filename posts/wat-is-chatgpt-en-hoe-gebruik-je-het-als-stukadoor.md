@@ -48,7 +48,11 @@ Met ChatGPT kun je een tekst voorbereiden die je zelf controleert en verstuurt. 
 | Klantherinnering | Bericht opstellen en zelf sturen | Een WhatsApp-bericht koppelen aan de datum in de agenda |
 | Reviews verzamelen | Zelf om een review vragen | Een verzoek versturen zodra een klus klaar is |
 | Social media | Bijschrift schrijven en zelf plannen | Berichten maken en inplannen |
-| Telefoon en website | Zelf vragen beantwoorden | Een telefonist of chatbot standaardvragen laten opvangen |
+| Telefoon | Zelf opnemen | Een AI-telefonist dag en nacht oproepen laten aannemen |
+| Website | Zelf vragen beantwoorden | Een geïntegreerde chatbot standaardvragen laten opvangen |
+| SEO en vindbaarheid | Zelf website en publicaties bijhouden | SEO-optimalisatie opnemen in je vaste publicatiewerk |
+
+Bij de eerste publicatie beschreef het artikel StukadoorAI als een pakket met twintig functies. Het combineerde onder meer de automatiseringen uit de tabel en maakte beeldmateriaal in de huisstijl van het bedrijf. De toenmalige beheerde variant omvatte een maandelijks gesprek van 15 minuten over onder meer SEO, reviews en sociale media. ChatGPT kon bij de eerste publicatie via DALL-E afbeeldingen genereren.
 
 Geef bij een losse schrijftaak context mee, zoals de gewenste huisstijl, het seizoen en of je voor een renovatie- of nieuwbouwklant schrijft. Werk voor blijvende vindbaarheid ook aan je website, reviews en sociale kanalen.
 
