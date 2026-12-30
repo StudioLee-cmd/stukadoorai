@@ -67,6 +67,10 @@
   "lastmod": "2026-11-29T20:36:56+01:00",
   "sha256": "795fd8dbb8ae1a83d7f5b906a83fe97324ed55028eb7b4764eedf7a1cc3308bc"
  },
+ "inkoopfactuur-groothandel-per-klus-boeken": {
+  "lastmod": "2026-12-30T09:00:21+00:00",
+  "sha256": "cd8c11d7454f8a41f34f2514d7eea300fbd473564f695f609eed932c0bf6575e"
+ },
  "keurmerk-stukadoor-noa-afbouwkeur": {
   "lastmod": "2026-12-03T02:08:04+01:00",
   "sha256": "f2bff7b65733fa497c1e29ed06b39acb620836fa508ea4b2e6570aa736614752"
@@ -159,6 +163,10 @@
   "lastmod": "2026-12-18T01:22:34+01:00",
   "sha256": "ff4ea916b31c6c5b670ae42aed02f3cefdab00b4b7790f5742ef3b5a2d9541f0"
  },
+ "pagina-per-afwerking-stukadoor-website": {
+  "lastmod": "2026-12-30T09:00:21+00:00",
+  "sha256": "832098a04d152fc2ea037ea4a288c2e9c792795773160f38dce3ee1060b0547d"
+ },
  "pakbon-stucmateriaal-controleren-bouw": {
   "lastmod": "2026-12-21T02:03:32+01:00",
   "sha256": "6103a289f07fbd400f0b55817ab891756a4734c4d97c9377874dbd17dcdc9eef"
@@ -218,6 +226,10 @@
  "stucmateriaal-per-klus-boeken-gedeelde-bus": {
   "lastmod": "2026-12-19T00:38:26+01:00",
   "sha256": "7769441c2c386881c1420c718b34d25297f7050a50be7a64fce4b89ee88f2f3f"
+ },
+ "stucwerk-droogtijd-winter-klant": {
+  "lastmod": "2026-12-30T09:00:21+00:00",
+  "sha256": "eff0cdb5e9d49426d0e9494d3641944d700fa5f5e2e41c7dfc15d4f341612e4c"
  },
  "stucwerk-inmeten-materiaalstaat": {
   "lastmod": "2026-12-01T03:09:14+01:00",
@@ -284,7 +296,7 @@
   "sha256": "bbe3a677d31e6d65f9753848fbf3b79b86f53c2450dd73b2a4196067408dd73c"
  },
  "uitgangssituatie-vastleggen-stucwerk": {
-  "lastmod": "2026-12-27T13:46:40+00:00",
+  "lastmod": "2026-12-27T14:46:50+01:00",
   "sha256": "6fa19884ca42cf0c0dd053506c2f00f030c05627b8017e69fc6c6f740ea2dc69"
  },
  "uren-per-m2-stucwerk-berekenen": {

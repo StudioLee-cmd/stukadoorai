@@ -1,0 +1,26 @@
+{
+  "inkoopfactuur-groothandel-per-klus-boeken": {
+    "cover": "right",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
+  },
+  "pagina-per-afwerking-stukadoor-website": {
+    "cover": "right",
+    "position": "left",
+    "quote": "wide",
+    "related": "after",
+    "summary": "intro",
+    "table": "inline"
+  },
+  "stucwerk-droogtijd-winter-klant": {
+    "cover": "left",
+    "position": "right",
+    "quote": "wide",
+    "related": "after",
+    "summary": "intro",
+    "table": "inline"
+  }
+}
