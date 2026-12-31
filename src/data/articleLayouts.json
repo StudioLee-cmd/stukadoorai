@@ -15,6 +15,14 @@
     "summary": "intro",
     "table": "inline"
   },
+  "scheuren-stucwerk-na-oplevering-klacht": {
+    "cover": "last",
+    "position": "right",
+    "quote": "inset",
+    "related": "after",
+    "summary": "intro",
+    "table": "inline"
+  },
   "stucwerk-droogtijd-winter-klant": {
     "cover": "left",
     "position": "right",

@@ -68,7 +68,7 @@
   "sha256": "795fd8dbb8ae1a83d7f5b906a83fe97324ed55028eb7b4764eedf7a1cc3308bc"
  },
  "inkoopfactuur-groothandel-per-klus-boeken": {
-  "lastmod": "2026-12-30T09:00:21+00:00",
+  "lastmod": "2026-12-30T10:00:34+01:00",
   "sha256": "cd8c11d7454f8a41f34f2514d7eea300fbd473564f695f609eed932c0bf6575e"
  },
  "keurmerk-stukadoor-noa-afbouwkeur": {
@@ -164,7 +164,7 @@
   "sha256": "ff4ea916b31c6c5b670ae42aed02f3cefdab00b4b7790f5742ef3b5a2d9541f0"
  },
  "pagina-per-afwerking-stukadoor-website": {
-  "lastmod": "2026-12-30T09:00:21+00:00",
+  "lastmod": "2026-12-30T10:00:34+01:00",
   "sha256": "832098a04d152fc2ea037ea4a288c2e9c792795773160f38dce3ee1060b0547d"
  },
  "pakbon-stucmateriaal-controleren-bouw": {
@@ -203,6 +203,10 @@
   "lastmod": "2026-11-29T20:36:56+01:00",
   "sha256": "bbce5bdecdc85fd806666eceb51732a177025978cf0f5b220bf3d7517b4443f7"
  },
+ "scheuren-stucwerk-na-oplevering-klacht": {
+  "lastmod": "2026-12-31T20:39:21+00:00",
+  "sha256": "208bb69d7cb70c21c24d5bd4129913b42835eca49819656555ec94ba62d1d30f"
+ },
  "seizoensmarketing-stukadoor-planning": {
   "lastmod": "2026-11-29T20:36:56+01:00",
   "sha256": "93d3e413bb4a43c4e8def266bbb95c4867f5e9d55872c110d58d6f9a5c04648d"
@@ -228,7 +232,7 @@
   "sha256": "7769441c2c386881c1420c718b34d25297f7050a50be7a64fce4b89ee88f2f3f"
  },
  "stucwerk-droogtijd-winter-klant": {
-  "lastmod": "2026-12-30T09:00:21+00:00",
+  "lastmod": "2026-12-30T10:00:34+01:00",
   "sha256": "eff0cdb5e9d49426d0e9494d3641944d700fa5f5e2e41c7dfc15d4f341612e4c"
  },
  "stucwerk-inmeten-materiaalstaat": {
