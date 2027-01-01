@@ -30,5 +30,13 @@
     "related": "after",
     "summary": "intro",
     "table": "inline"
+  },
+  "stukadoor-aannemer-onderaanneming-bouwplaats": {
+    "cover": "left",
+    "position": "wide",
+    "quote": "inset",
+    "related": "before",
+    "summary": "intro",
+    "table": "inline"
   }
 }

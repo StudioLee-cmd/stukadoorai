@@ -204,7 +204,7 @@
   "sha256": "bbce5bdecdc85fd806666eceb51732a177025978cf0f5b220bf3d7517b4443f7"
  },
  "scheuren-stucwerk-na-oplevering-klacht": {
-  "lastmod": "2026-12-31T20:39:21+00:00",
+  "lastmod": "2026-12-31T21:39:29+01:00",
   "sha256": "208bb69d7cb70c21c24d5bd4129913b42835eca49819656555ec94ba62d1d30f"
  },
  "seizoensmarketing-stukadoor-planning": {
@@ -242,6 +242,10 @@
  "stucwerk-video-maken-stukadoor": {
   "lastmod": "2026-11-29T20:36:56+01:00",
   "sha256": "ccd768d6e60f82eae68162631dba134639022644763f4a41491c58988980b8ba"
+ },
+ "stukadoor-aannemer-onderaanneming-bouwplaats": {
+  "lastmod": "2027-01-01T05:46:11+00:00",
+  "sha256": "3873afe1c7fdff34f563272ed9fd5222de0e4e58af2b29ae256f0131326c3d8d"
  },
  "stukadoor-aanvragen-telefoon-gemiste-kansen-per-week": {
   "lastmod": "2026-11-29T20:36:56+01:00",
